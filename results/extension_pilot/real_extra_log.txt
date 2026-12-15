@@ -1,0 +1,8 @@
+California housing (3000-row sample)   n= 3000 m=9 | dependence-free columns   0% | strong pairs  22% | tied-value share   57% || 2%: +6.3%† (tier 0.9); 5%: uniform; 10%: uniform; 25%: uniform
+NYC taxi trips (3000-row sample)       n= 3000 m=6 | dependence-free columns  17% | strong pairs  27% | tied-value share   89% || 2%: uniform; 5%: +0.1%† (tier 0.95); 10%: +9.7% (tier 0.8); 25%: uniform
+Titanic passengers                     n=  714 m=6 | dependence-free columns   0% | strong pairs   7% | tied-value share   92% || 2%: uniform; 5%: uniform; 10%: +4.8%† (tier 0.85); 25%: uniform
+Gapminder (country-years)              n= 1704 m=5 | dependence-free columns  40% | strong pairs  10% | tied-value share   39% || 2%: uniform; 5%: uniform; 10%: uniform; 25%: +21.6% (tier 0.6)
+Exoplanets                             n=  498 m=5 | dependence-free columns  20% | strong pairs  10% | tied-value share   50% || 2%: uniform; 5%: uniform; 10%: uniform; 25%: uniform
+
+ALL five real tables x 4 block shares (fixed procedure, new seeds 13000-13129): 20 settings | pilot kept uniform in 15 | adaptive chosen in 5: significantly better 2, significantly worse 0, not different 3
+      among chosen: median change +6.3%, worst +0.1%, best +21.6%; changes below -2%: 0; mean change over ALL 20 settings (ties count as 0): +2.12%

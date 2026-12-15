@@ -1,0 +1,145 @@
+metric,method,dataset,p,diff,bound,noninf,worse,better
+attribute-inference R2 (risk),adk,Auto MPG,0.05,-0.04678573657533329,-0.03243802721423003,True,False,True
+attribute-inference R2 (risk),adk,Auto MPG,0.1,-0.05756694400159522,-0.041725973633659666,True,False,True
+attribute-inference R2 (risk),adk,Auto MPG,0.25,-0.1802887770256664,-0.14760104895623155,True,False,True
+attribute-inference R2 (risk),adk,Breast cancer,0.05,-0.03930720229396797,-0.028731181202408772,True,False,True
+attribute-inference R2 (risk),adk,Breast cancer,0.1,-0.05869334734713161,-0.0468813858252126,True,False,True
+attribute-inference R2 (risk),adk,Breast cancer,0.25,-0.1475024547560323,-0.09856691223641476,True,False,True
+attribute-inference R2 (risk),adk,CASC (Census),0.05,-0.08892528073567059,-0.07824183457051719,True,False,True
+attribute-inference R2 (risk),adk,CASC (Census),0.1,-0.15259770449538648,-0.13492408980440948,True,False,True
+attribute-inference R2 (risk),adk,CASC (Census),0.25,-0.1442315703496214,-0.11223850857620807,True,False,True
+attribute-inference R2 (risk),adk,Diamonds (3000-row sample),0.05,-0.009121139758079237,-0.006149536867343705,True,False,True
+attribute-inference R2 (risk),adk,Diamonds (3000-row sample),0.1,-0.011314391878227359,-0.006649093848232529,True,False,True
+attribute-inference R2 (risk),adk,Diamonds (3000-row sample),0.25,0.014499504763264122,0.03421767818100822,False,False,False
+attribute-inference R2 (risk),adk,Simulated financial,0.05,-0.02598822629722505,-0.021349345008225704,True,False,True
+attribute-inference R2 (risk),adk,Simulated financial,0.1,-0.05087991649775237,-0.04075822945809973,True,False,True
+attribute-inference R2 (risk),adk,Simulated financial,0.25,-0.03135757332794923,-0.018189777703499714,True,False,True
+attribute-inference R2 (risk),adk,Simulated healthcare,0.05,-0.0021091186195753824,0.007096446485551159,True,False,False
+attribute-inference R2 (risk),adk,Simulated healthcare,0.1,-0.016540968266965425,-0.00414393064490234,True,False,True
+attribute-inference R2 (risk),adk,Simulated healthcare,0.25,0.011962881198661957,0.026983623735590486,True,False,False
+attribute-inference R2 (risk),cp,Auto MPG,0.05,-0.018565827566253763,0.014134352705237881,True,False,False
+attribute-inference R2 (risk),cp,Auto MPG,0.1,-0.020057855522424416,0.015270248711130072,True,False,False
+attribute-inference R2 (risk),cp,Auto MPG,0.25,-0.012468736289628782,0.009492575317598612,True,False,False
+attribute-inference R2 (risk),cp,Breast cancer,0.05,-0.02478536969537514,0.0001746677494375362,True,False,False
+attribute-inference R2 (risk),cp,Breast cancer,0.1,-0.008639694159103102,0.01220543393765447,True,False,False
+attribute-inference R2 (risk),cp,Breast cancer,0.25,0.0220270897984295,0.04762015359487819,False,False,False
+attribute-inference R2 (risk),cp,CASC (Census),0.05,-0.15629850695422706,-0.14202557583962497,True,False,True
+attribute-inference R2 (risk),cp,CASC (Census),0.1,-0.22685957793264486,-0.20232584499680217,True,False,True
+attribute-inference R2 (risk),cp,CASC (Census),0.25,-0.1940466613765648,-0.16330846706686308,True,False,True
+attribute-inference R2 (risk),cp,Diamonds (3000-row sample),0.05,-0.014447134049764143,-0.011349460667409824,True,False,True
+attribute-inference R2 (risk),cp,Diamonds (3000-row sample),0.1,-0.016355105797716856,-0.011481155810203024,True,False,True
+attribute-inference R2 (risk),cp,Diamonds (3000-row sample),0.25,0.0325636688698318,0.04993828950748338,False,True,False
+attribute-inference R2 (risk),cp,Simulated financial,0.05,-0.01712434221719649,-0.011066353960294848,True,False,True
+attribute-inference R2 (risk),cp,Simulated financial,0.1,-0.026436693622366305,-0.01648352952271389,True,False,True
+attribute-inference R2 (risk),cp,Simulated financial,0.25,-0.0661670967878584,-0.053907709912382334,True,False,True
+attribute-inference R2 (risk),cp,Simulated healthcare,0.05,-0.0035866701797031813,0.010808517600789904,True,False,False
+attribute-inference R2 (risk),cp,Simulated healthcare,0.1,-0.05360790761039361,-0.0354313188106459,True,False,True
+attribute-inference R2 (risk),cp,Simulated healthcare,0.25,0.035964122203442625,0.05915307634256474,False,True,False
+membership AUC (risk),adk,Auto MPG,0.05,-0.04493440233236152,-0.031317220102760904,True,False,True
+membership AUC (risk),adk,Auto MPG,0.1,-0.044856309870887096,-0.03406388570263551,True,False,True
+membership AUC (risk),adk,Auto MPG,0.25,-0.033262182423990004,-0.01750355719786472,True,False,True
+membership AUC (risk),adk,Breast cancer,0.05,-0.02681924882629106,-0.02358161969861967,True,False,True
+membership AUC (risk),adk,Breast cancer,0.1,-0.0348740329299742,-0.03188938929831647,True,False,True
+membership AUC (risk),adk,Breast cancer,0.25,-0.07174502413542289,-0.06839132040595519,True,False,True
+membership AUC (risk),adk,CASC (Census),0.05,-0.07631047096479193,-0.07319281986895339,True,False,True
+membership AUC (risk),adk,CASC (Census),0.1,-0.11618678555098312,-0.11114779783622768,True,False,True
+membership AUC (risk),adk,CASC (Census),0.25,-0.03534865112025606,-0.029446229778518827,True,False,True
+membership AUC (risk),adk,Diamonds (3000-row sample),0.05,-0.04259143703703703,-0.03991608668649148,True,False,True
+membership AUC (risk),adk,Diamonds (3000-row sample),0.1,-0.026788977777777764,-0.0234370758940196,True,False,True
+membership AUC (risk),adk,Diamonds (3000-row sample),0.25,-0.0030637629629629757,-0.00045054511306077917,True,False,True
+membership AUC (risk),adk,Simulated financial,0.05,-0.013977866666666672,-0.012269849167739866,True,False,True
+membership AUC (risk),adk,Simulated financial,0.1,-0.02318533333333331,-0.020605474401187932,True,False,True
+membership AUC (risk),adk,Simulated financial,0.25,-0.12846800000000003,-0.12196378360765844,True,False,True
+membership AUC (risk),adk,Simulated healthcare,0.05,0.0032389925925926303,0.004297417971616601,True,True,False
+membership AUC (risk),adk,Simulated healthcare,0.1,-0.0028022518518518707,-0.002148064366300728,True,False,True
+membership AUC (risk),adk,Simulated healthcare,0.25,-0.0005402074074073745,0.0053582476039020785,True,False,False
+membership AUC (risk),cp,Auto MPG,0.05,-0.012319519644592531,0.009378975173306174,True,False,False
+membership AUC (risk),cp,Auto MPG,0.1,-0.005586214077467718,0.004252841397784556,True,False,False
+membership AUC (risk),cp,Auto MPG,0.25,0.00028633902540608304,0.0007906708531217211,True,False,False
+membership AUC (risk),cp,Breast cancer,0.05,-0.10504116246776436,-0.07303616786446487,True,False,True
+membership AUC (risk),cp,Breast cancer,0.1,-0.08898614692851946,-0.06263941123668415,True,False,True
+membership AUC (risk),cp,Breast cancer,0.25,-0.03335978311181645,-0.021603023705732055,True,False,True
+membership AUC (risk),cp,CASC (Census),0.05,-0.1419965706447188,-0.13685670583781248,True,False,True
+membership AUC (risk),cp,CASC (Census),0.1,-0.15061271147690902,-0.14610618325582495,True,False,True
+membership AUC (risk),cp,CASC (Census),0.25,-0.03701097393689987,-0.03104183149212155,True,False,True
+membership AUC (risk),cp,Diamonds (3000-row sample),0.05,-0.0671649777777778,-0.06409711977887467,True,False,True
+membership AUC (risk),cp,Diamonds (3000-row sample),0.1,-0.03989934814814814,-0.03591254022462856,True,False,True
+membership AUC (risk),cp,Diamonds (3000-row sample),0.25,-0.002495822222222214,-1.2055165576738483e-05,True,False,True
+membership AUC (risk),cp,Simulated financial,0.05,-0.018713599999999997,-0.016685897754901993,True,False,True
+membership AUC (risk),cp,Simulated financial,0.1,-0.03973546666666667,-0.03743206055896904,True,False,True
+membership AUC (risk),cp,Simulated financial,0.25,-0.22068479999999996,-0.21480269145522304,True,False,True
+membership AUC (risk),cp,Simulated healthcare,0.05,0.0005577481481482478,0.0024545379085852623,True,False,False
+membership AUC (risk),cp,Simulated healthcare,0.1,-0.025956859259259266,-0.020704726163627216,True,False,True
+membership AUC (risk),cp,Simulated healthcare,0.25,-0.008265007407407425,0.028571280947473535,False,False,False
+linkage error (protection),adk,Auto MPG,0.05,0.07766738418697552,0.06220120389061431,True,False,True
+linkage error (protection),adk,Auto MPG,0.1,0.06565756378635154,0.04012035719143944,True,False,True
+linkage error (protection),adk,Auto MPG,0.25,0.15576851923964072,0.1373181269572635,True,False,True
+linkage error (protection),adk,Breast cancer,0.05,0.08366476449226672,0.07157496972895265,True,False,True
+linkage error (protection),adk,Breast cancer,0.1,0.1206170816098055,0.10520505731869645,True,False,True
+linkage error (protection),adk,Breast cancer,0.25,0.17182172087732733,0.1395008928551215,True,False,True
+linkage error (protection),adk,CASC (Census),0.05,0.2199578053736377,0.2001144365469283,True,False,True
+linkage error (protection),adk,CASC (Census),0.1,0.2569907089793992,0.23283518140305842,True,False,True
+linkage error (protection),adk,CASC (Census),0.25,0.08413174427054566,0.06449342080702582,True,False,True
+linkage error (protection),adk,Diamonds (3000-row sample),0.05,0.03369768901212835,0.029579061847451234,True,False,True
+linkage error (protection),adk,Diamonds (3000-row sample),0.1,0.013545756490570585,0.007541756506154933,True,False,True
+linkage error (protection),adk,Diamonds (3000-row sample),0.25,-0.0015672868331126763,-0.015881825497153987,True,False,False
+linkage error (protection),adk,Simulated financial,0.05,0.03721572519022008,0.028258921285941898,True,False,True
+linkage error (protection),adk,Simulated financial,0.1,0.12700882220859147,0.11384394055397289,True,False,True
+linkage error (protection),adk,Simulated financial,0.25,0.08655199901407139,0.07102424727528335,True,False,True
+linkage error (protection),adk,Simulated healthcare,0.05,-0.008615244957243329,-0.014497493118188872,True,True,False
+linkage error (protection),adk,Simulated healthcare,0.1,0.02692521986819723,0.00941456867035495,True,False,True
+linkage error (protection),adk,Simulated healthcare,0.25,0.011429950584970427,-0.0002042547198490008,True,False,False
+linkage error (protection),cp,Auto MPG,0.05,0.017439695680617446,-0.013277017086483649,True,False,False
+linkage error (protection),cp,Auto MPG,0.1,0.013287921327037681,-0.010116229189653133,True,False,False
+linkage error (protection),cp,Auto MPG,0.25,0.007873032986800421,-0.005993819812141225,True,False,False
+linkage error (protection),cp,Breast cancer,0.05,0.16647392586944493,0.0848392626300905,True,False,True
+linkage error (protection),cp,Breast cancer,0.1,0.12157134610911761,0.0592798443898068,True,False,True
+linkage error (protection),cp,Breast cancer,0.25,-0.028204011778438245,-0.07120299548058237,False,False,False
+linkage error (protection),cp,CASC (Census),0.05,0.3861168204776252,0.36015448139529493,True,False,True
+linkage error (protection),cp,CASC (Census),0.1,0.31029464621647285,0.29364437366646523,True,False,True
+linkage error (protection),cp,CASC (Census),0.25,0.10509333159324007,0.07514334478365092,True,False,True
+linkage error (protection),cp,Diamonds (3000-row sample),0.05,0.04569408723996155,0.040816582165961526,True,False,True
+linkage error (protection),cp,Diamonds (3000-row sample),0.1,0.012266391814983861,0.007076184309329095,True,False,True
+linkage error (protection),cp,Diamonds (3000-row sample),0.25,-0.03825372769476935,-0.05088204096660911,False,True,False
+linkage error (protection),cp,Simulated financial,0.05,0.025263184486135716,0.018914004507523195,True,False,True
+linkage error (protection),cp,Simulated financial,0.1,0.07265309690686549,0.05696165073491198,True,False,True
+linkage error (protection),cp,Simulated financial,0.25,0.12053055623355431,0.10499225024919286,True,False,True
+linkage error (protection),cp,Simulated healthcare,0.05,0.019094387887798943,0.008303165949369152,True,False,True
+linkage error (protection),cp,Simulated healthcare,0.1,0.20225786695389328,0.17869353946930652,True,False,True
+linkage error (protection),cp,Simulated healthcare,0.25,0.00397855796554043,-0.018542406226736443,True,False,False
+"CM3 confidentiality (protection, relative)",adk,Auto MPG,0.05,-0.27371994528323446,-0.43066976589168027,False,True,False
+"CM3 confidentiality (protection, relative)",adk,Auto MPG,0.1,-0.20637895117628813,-0.3419012085817035,False,True,False
+"CM3 confidentiality (protection, relative)",adk,Auto MPG,0.25,0.03745273618049114,-0.07177410247662336,True,False,False
+"CM3 confidentiality (protection, relative)",adk,Breast cancer,0.05,-0.373843497230852,-0.4798029247819764,False,True,False
+"CM3 confidentiality (protection, relative)",adk,Breast cancer,0.1,-0.4587591169720218,-0.5155816609550893,False,True,False
+"CM3 confidentiality (protection, relative)",adk,Breast cancer,0.25,-0.21610194875727617,-0.2761257655958064,False,True,False
+"CM3 confidentiality (protection, relative)",adk,CASC (Census),0.05,-0.20457132693687208,-0.24227093572579272,False,True,False
+"CM3 confidentiality (protection, relative)",adk,CASC (Census),0.1,-0.33244282815297793,-0.35718475100400704,False,True,False
+"CM3 confidentiality (protection, relative)",adk,CASC (Census),0.25,-0.3304275481056841,-0.3478315869158173,False,True,False
+"CM3 confidentiality (protection, relative)",adk,Diamonds (3000-row sample),0.05,-0.41192021433054604,-0.43406743407508264,False,True,False
+"CM3 confidentiality (protection, relative)",adk,Diamonds (3000-row sample),0.1,-0.266109382020253,-0.27893822497346205,False,True,False
+"CM3 confidentiality (protection, relative)",adk,Diamonds (3000-row sample),0.25,-0.3204967412293752,-0.32842485585917325,False,True,False
+"CM3 confidentiality (protection, relative)",adk,Simulated financial,0.05,-0.21516948702820587,-0.25326153972628374,False,True,False
+"CM3 confidentiality (protection, relative)",adk,Simulated financial,0.1,-0.26399355400962066,-0.28866516398040803,False,True,False
+"CM3 confidentiality (protection, relative)",adk,Simulated financial,0.25,-0.29978997147984526,-0.31696650909985397,False,True,False
+"CM3 confidentiality (protection, relative)",adk,Simulated healthcare,0.05,0.01765471519237632,-0.011042182940983608,True,False,False
+"CM3 confidentiality (protection, relative)",adk,Simulated healthcare,0.1,0.014991413248629135,-0.008137483168468058,True,False,False
+"CM3 confidentiality (protection, relative)",adk,Simulated healthcare,0.25,0.005859001880199928,-0.007822786893078639,True,False,False
+"CM3 confidentiality (protection, relative)",cp,Auto MPG,0.05,0.0,0.0,True,False,False
+"CM3 confidentiality (protection, relative)",cp,Auto MPG,0.1,0.0,0.0,True,False,False
+"CM3 confidentiality (protection, relative)",cp,Auto MPG,0.25,0.0,0.0,True,False,False
+"CM3 confidentiality (protection, relative)",cp,Breast cancer,0.05,-0.4813926751393602,-0.5835610099597168,False,True,False
+"CM3 confidentiality (protection, relative)",cp,Breast cancer,0.1,-0.5244579734238867,-0.564069515304638,False,True,False
+"CM3 confidentiality (protection, relative)",cp,Breast cancer,0.25,-0.2907945187636876,-0.35164079159181477,False,True,False
+"CM3 confidentiality (protection, relative)",cp,CASC (Census),0.05,-0.20434468135609593,-0.242022150219266,False,True,False
+"CM3 confidentiality (protection, relative)",cp,CASC (Census),0.1,-0.32890899051411815,-0.3553291083289995,False,True,False
+"CM3 confidentiality (protection, relative)",cp,CASC (Census),0.25,-0.3374876589367505,-0.35832726718024,False,True,False
+"CM3 confidentiality (protection, relative)",cp,Diamonds (3000-row sample),0.05,-0.5419818916870396,-0.5658828614304787,False,True,False
+"CM3 confidentiality (protection, relative)",cp,Diamonds (3000-row sample),0.1,-0.28499186599295534,-0.29757644226235036,False,True,False
+"CM3 confidentiality (protection, relative)",cp,Diamonds (3000-row sample),0.25,-0.33014243616151573,-0.3377511706000673,False,True,False
+"CM3 confidentiality (protection, relative)",cp,Simulated financial,0.05,-0.2159621998429735,-0.253872193596262,False,True,False
+"CM3 confidentiality (protection, relative)",cp,Simulated financial,0.1,-0.26439893665716374,-0.2879023650477028,False,True,False
+"CM3 confidentiality (protection, relative)",cp,Simulated financial,0.25,-0.29787261907039714,-0.31280219452397234,False,True,False
+"CM3 confidentiality (protection, relative)",cp,Simulated healthcare,0.05,-0.43274487995535554,-0.47094961684396086,False,True,False
+"CM3 confidentiality (protection, relative)",cp,Simulated healthcare,0.1,-0.47324864194852767,-0.5118522196120439,False,True,False
+"CM3 confidentiality (protection, relative)",cp,Simulated healthcare,0.25,-0.44046865004363356,-0.4626981489423078,False,True,False

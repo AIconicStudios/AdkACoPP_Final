@@ -1,0 +1,37 @@
+dataset,p,choice,change,pv
+Artificial (paper),0.02,uniform,0.0,1.0
+Artificial (paper),0.05,uniform,0.0,1.0
+Artificial (paper),0.1,uniform,0.0,1.0
+Artificial (paper),0.25,uniform,0.0,1.0
+Auto MPG,0.02,tier 0.6,0.21487737226875425,0.911085047413212
+Auto MPG,0.05,cont 0.06,16.450083172996173,6.898684383497137e-05
+Auto MPG,0.1,tier 0.9,8.134987482583073,0.00042196682600004757
+Auto MPG,0.25,uniform,0.0,1.0
+Breast cancer,0.02,uniform,0.0,1.0
+Breast cancer,0.05,uniform,0.0,1.0
+Breast cancer,0.1,cont 0.03,23.337658311683846,4.165532226501289e-25
+Breast cancer,0.25,uniform,0.0,1.0
+CASC (Census),0.02,cont 0.1,6.558488121921766,0.010051017421866312
+CASC (Census),0.05,tier 0.7,2.471388602223339,0.3344681828538632
+CASC (Census),0.1,uniform,0.0,1.0
+CASC (Census),0.25,uniform,0.0,1.0
+Diabetes,0.02,uniform,0.0,1.0
+Diabetes,0.05,cont 0.06,5.062002057211218,0.01568634420464271
+Diabetes,0.1,tier 0.95,19.09546490916089,5.374407892653305e-08
+Diabetes,0.25,uniform,0.0,1.0
+Diamonds (3000-row sample),0.02,tier 0.6,32.418655687996434,5.975084577627585e-16
+Diamonds (3000-row sample),0.05,cont 0.1,21.389984085483373,4.203901559587616e-13
+Diamonds (3000-row sample),0.1,tier 0.8,5.524560307673744,2.2921209597910677e-06
+Diamonds (3000-row sample),0.25,cont 0.1,2.702068932311785,0.0005974724589350203
+Simulated financial,0.02,uniform,0.0,1.0
+Simulated financial,0.05,uniform,0.0,1.0
+Simulated financial,0.1,tier 0.7,14.230568943732909,2.3510414909636934e-08
+Simulated financial,0.25,tier 0.6,14.90977688789766,5.524636079839525e-13
+Simulated healthcare,0.02,cont 0.03,10.845482662774062,4.032287819832201e-06
+Simulated healthcare,0.05,cont 0.06,11.196846439995753,5.242750295131095e-10
+Simulated healthcare,0.1,tier 0.6,8.777797999757079,1.9314198073993445e-07
+Simulated healthcare,0.25,uniform,0.0,1.0
+Wine,0.02,uniform,0.0,1.0
+Wine,0.05,tier 0.85,15.163550263045277,2.783149105348781e-09
+Wine,0.1,tier 0.8,2.8088504574283424,0.1742620499809736
+Wine,0.25,uniform,0.0,1.0

@@ -1,0 +1,16 @@
+Artificial (paper) 1s
+Simulated financial 4s
+Simulated healthcare 9s
+CASC (Census) 11s
+Breast cancer 15s
+Wine 16s
+Diabetes 18s
+Diamonds (3000-row sample) 22s
+Auto MPG 23s
+A) nine datasets, tertile-only, new pilot seeds 11000-11014, test seeds 11100-11129: 36 settings | pilot kept uniform in 22 | adaptive chosen in 14: significantly better 11, significantly worse 1, not different 2
+      among chosen: median change +9.2%, worst -7.8%, best +27.9%; changes below -2%: 1; mean change over ALL 36 settings (ties count as 0): +4.11%
+tables 10 42s
+tables 20 60s
+tables 30 81s
+B) tertile-only, 30 further new random tables x 3 block shares: 90 settings | pilot kept uniform in 61 | adaptive chosen in 29: significantly better 19, significantly worse 0, not different 10
+      among chosen: median change +9.2%, worst -2.9%, best +21.2%; changes below -2%: 1; mean change over ALL 90 settings (ties count as 0): +2.94%

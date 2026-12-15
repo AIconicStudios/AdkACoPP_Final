@@ -1,0 +1,1801 @@
+dataset,p,method,seed,tstr
+Simulated financial,0.05,uniform,42,0.9400046610701629
+Simulated financial,0.05,adk,42,0.9401072583600552
+Simulated financial,0.05,random,42,0.9417278934344564
+Simulated financial,0.05,reverse,42,0.9212880514302901
+Simulated financial,0.05,cp,42,0.9405547903170137
+Simulated financial,0.05,uniform,43,0.9517919062257988
+Simulated financial,0.05,adk,43,0.9506283645444984
+Simulated financial,0.05,random,43,0.9324611631970642
+Simulated financial,0.05,reverse,43,0.9298642894704356
+Simulated financial,0.05,cp,43,0.9523539922261333
+Simulated financial,0.05,uniform,44,0.9536434050962588
+Simulated financial,0.05,adk,44,0.9537623974433449
+Simulated financial,0.05,random,44,0.9365642992942184
+Simulated financial,0.05,reverse,44,0.935621479232467
+Simulated financial,0.05,cp,44,0.9538605616717664
+Simulated financial,0.05,uniform,45,0.9529732130335035
+Simulated financial,0.05,adk,45,0.9504503101837951
+Simulated financial,0.05,random,45,0.9286157764881903
+Simulated financial,0.05,reverse,45,0.9184237085753912
+Simulated financial,0.05,cp,45,0.9508744932057134
+Simulated financial,0.05,uniform,46,0.9507975516934709
+Simulated financial,0.05,adk,46,0.9559924849349798
+Simulated financial,0.05,random,46,0.9449655328086295
+Simulated financial,0.05,reverse,46,0.936795932556215
+Simulated financial,0.05,cp,46,0.9570138160979789
+Simulated financial,0.05,uniform,47,0.9505226484752822
+Simulated financial,0.05,adk,47,0.9522320839700897
+Simulated financial,0.05,random,47,0.9526225062694252
+Simulated financial,0.05,reverse,47,0.934868438591385
+Simulated financial,0.05,cp,47,0.9506706642761317
+Simulated financial,0.05,uniform,48,0.94824764675472
+Simulated financial,0.05,adk,48,0.9597615684796524
+Simulated financial,0.05,random,48,0.9337182764407997
+Simulated financial,0.05,reverse,48,0.9260761260986858
+Simulated financial,0.05,cp,48,0.9592580255511749
+Simulated financial,0.05,uniform,49,0.9341081104048422
+Simulated financial,0.05,adk,49,0.9411003171285975
+Simulated financial,0.05,random,49,0.9333845865680266
+Simulated financial,0.05,reverse,49,0.9031961294800799
+Simulated financial,0.05,cp,49,0.9399846750986275
+Simulated financial,0.05,uniform,50,0.9457507114028224
+Simulated financial,0.05,adk,50,0.9495240738706059
+Simulated financial,0.05,random,50,0.9285692555236743
+Simulated financial,0.05,reverse,50,0.9147578418310904
+Simulated financial,0.05,cp,50,0.9497060957301802
+Simulated financial,0.05,uniform,51,0.9481687229362509
+Simulated financial,0.05,adk,51,0.947648174936616
+Simulated financial,0.05,random,51,0.9342628403904998
+Simulated financial,0.05,reverse,51,0.9267761390608626
+Simulated financial,0.05,cp,51,0.9483555025343752
+Simulated financial,0.05,uniform,52,0.9497026776528467
+Simulated financial,0.05,adk,52,0.9427782822025313
+Simulated financial,0.05,random,52,0.9349875239659109
+Simulated financial,0.05,reverse,52,0.9271347062452104
+Simulated financial,0.05,cp,52,0.9447953534356315
+Simulated financial,0.05,uniform,53,0.9459556568941706
+Simulated financial,0.05,adk,53,0.9511899685400469
+Simulated financial,0.05,random,53,0.9462068586343548
+Simulated financial,0.05,reverse,53,0.9358289774985638
+Simulated financial,0.05,cp,53,0.9497897383520756
+Simulated financial,0.05,uniform,54,0.9421981865306763
+Simulated financial,0.05,adk,54,0.945446580146465
+Simulated financial,0.05,random,54,0.9011474331994015
+Simulated financial,0.05,reverse,54,0.9025396947611158
+Simulated financial,0.05,cp,54,0.9448636198908705
+Simulated financial,0.05,uniform,55,0.9519355108739326
+Simulated financial,0.05,adk,55,0.9519140506282912
+Simulated financial,0.05,random,55,0.9548158433394939
+Simulated financial,0.05,reverse,55,0.9329812518798665
+Simulated financial,0.05,cp,55,0.9505070551680457
+Simulated financial,0.05,uniform,56,0.9505096340551751
+Simulated financial,0.05,adk,56,0.9547907801986939
+Simulated financial,0.05,random,56,0.9548220657436511
+Simulated financial,0.05,reverse,56,0.9202619255315937
+Simulated financial,0.05,cp,56,0.9545629697880045
+Simulated financial,0.1,uniform,42,0.9268148927301407
+Simulated financial,0.1,adk,42,0.9319779317040439
+Simulated financial,0.1,random,42,0.9291584673022245
+Simulated financial,0.1,reverse,42,0.8684850309919686
+Simulated financial,0.1,cp,42,0.9295948885279893
+Simulated financial,0.1,uniform,43,0.9207800073503686
+Simulated financial,0.1,adk,43,0.9398803715935303
+Simulated financial,0.1,random,43,0.8962591064141825
+Simulated financial,0.1,reverse,43,0.8736645461471382
+Simulated financial,0.1,cp,43,0.9387731262168466
+Simulated financial,0.1,uniform,44,0.9374631830577692
+Simulated financial,0.1,adk,44,0.9459766595882964
+Simulated financial,0.1,random,44,0.9336048811453712
+Simulated financial,0.1,reverse,44,0.886518277153873
+Simulated financial,0.1,cp,44,0.9470033441131254
+Simulated financial,0.1,uniform,45,0.9310680311938686
+Simulated financial,0.1,adk,45,0.9350855198223803
+Simulated financial,0.1,random,45,0.9097165613982241
+Simulated financial,0.1,reverse,45,0.882452796656127
+Simulated financial,0.1,cp,45,0.9386616012755878
+Simulated financial,0.1,uniform,46,0.9297201146394445
+Simulated financial,0.1,adk,46,0.940562620662811
+Simulated financial,0.1,random,46,0.9337802936807038
+Simulated financial,0.1,reverse,46,0.8766219427864551
+Simulated financial,0.1,cp,46,0.9371178177405665
+Simulated financial,0.1,uniform,47,0.9392250410924982
+Simulated financial,0.1,adk,47,0.9422964429654187
+Simulated financial,0.1,random,47,0.9471375497778695
+Simulated financial,0.1,reverse,47,0.8948324791054894
+Simulated financial,0.1,cp,47,0.9446630770172745
+Simulated financial,0.1,uniform,48,0.9298162512456276
+Simulated financial,0.1,adk,48,0.9399318188753072
+Simulated financial,0.1,random,48,0.8981113512686766
+Simulated financial,0.1,reverse,48,0.8799980223760433
+Simulated financial,0.1,cp,48,0.9375598416093216
+Simulated financial,0.1,uniform,49,0.9210389654129373
+Simulated financial,0.1,adk,49,0.9255629933865139
+Simulated financial,0.1,random,49,0.9223770364743816
+Simulated financial,0.1,reverse,49,0.8688033098981819
+Simulated financial,0.1,cp,49,0.92609513463716
+Simulated financial,0.1,uniform,50,0.9244637397114858
+Simulated financial,0.1,adk,50,0.935928238575184
+Simulated financial,0.1,random,50,0.9138297167380529
+Simulated financial,0.1,reverse,50,0.8866351672042743
+Simulated financial,0.1,cp,50,0.933511670312634
+Simulated financial,0.1,uniform,51,0.9335042923879387
+Simulated financial,0.1,adk,51,0.9461371429168837
+Simulated financial,0.1,random,51,0.8934366903989779
+Simulated financial,0.1,reverse,51,0.8725412952081378
+Simulated financial,0.1,cp,51,0.9447157020552631
+Simulated financial,0.1,uniform,52,0.9324387771160054
+Simulated financial,0.1,adk,52,0.9312966409978358
+Simulated financial,0.1,random,52,0.92565108763727
+Simulated financial,0.1,reverse,52,0.8725660174811236
+Simulated financial,0.1,cp,52,0.9326445982616465
+Simulated financial,0.1,uniform,53,0.9399128897654034
+Simulated financial,0.1,adk,53,0.9470714316521545
+Simulated financial,0.1,random,53,0.9474544176443146
+Simulated financial,0.1,reverse,53,0.8985864888214122
+Simulated financial,0.1,cp,53,0.9466606284805871
+Simulated financial,0.1,uniform,54,0.9302889103096318
+Simulated financial,0.1,adk,54,0.9280754496889437
+Simulated financial,0.1,random,54,0.8699791622972166
+Simulated financial,0.1,reverse,54,0.8718781692029106
+Simulated financial,0.1,cp,54,0.9316070962431544
+Simulated financial,0.1,uniform,55,0.9329071667784226
+Simulated financial,0.1,adk,55,0.9386780768038953
+Simulated financial,0.1,random,55,0.9412869985307668
+Simulated financial,0.1,reverse,55,0.8726160926821921
+Simulated financial,0.1,cp,55,0.9434764363875526
+Simulated financial,0.1,uniform,56,0.935656741391822
+Simulated financial,0.1,adk,56,0.9370696350887115
+Simulated financial,0.1,random,56,0.9414941563020003
+Simulated financial,0.1,reverse,56,0.8775496607653576
+Simulated financial,0.1,cp,56,0.9374908899242416
+Simulated financial,0.25,uniform,42,0.8634751805231353
+Simulated financial,0.25,adk,42,0.8959487731892131
+Simulated financial,0.25,random,42,0.8788531470670091
+Simulated financial,0.25,reverse,42,0.5800850753456211
+Simulated financial,0.25,cp,42,0.8874286374359416
+Simulated financial,0.25,uniform,43,0.8341767420523387
+Simulated financial,0.25,adk,43,0.8718840083972591
+Simulated financial,0.25,random,43,0.6204002935616499
+Simulated financial,0.25,reverse,43,0.6341204844075877
+Simulated financial,0.25,cp,43,0.8772699568967595
+Simulated financial,0.25,uniform,44,0.8642112877415008
+Simulated financial,0.25,adk,44,0.8818530420110762
+Simulated financial,0.25,random,44,0.8820136209365911
+Simulated financial,0.25,reverse,44,0.5850042633881292
+Simulated financial,0.25,cp,44,0.8809164951336131
+Simulated financial,0.25,uniform,45,0.8737033074190799
+Simulated financial,0.25,adk,45,0.8963319727160483
+Simulated financial,0.25,random,45,0.642601478850776
+Simulated financial,0.25,reverse,45,0.5636269700221331
+Simulated financial,0.25,cp,45,0.901384008696257
+Simulated financial,0.25,uniform,46,0.8589071287115104
+Simulated financial,0.25,adk,46,0.9067737053311126
+Simulated financial,0.25,random,46,0.8575253432031734
+Simulated financial,0.25,reverse,46,0.621925908440512
+Simulated financial,0.25,cp,46,0.8961548770062777
+Simulated financial,0.25,uniform,47,0.8390276563264547
+Simulated financial,0.25,adk,47,0.8742168833540596
+Simulated financial,0.25,random,47,0.8642205015178586
+Simulated financial,0.25,reverse,47,0.6442135395025519
+Simulated financial,0.25,cp,47,0.8752247804407993
+Simulated financial,0.25,uniform,48,0.8534389362749831
+Simulated financial,0.25,adk,48,0.8723857069624896
+Simulated financial,0.25,random,48,0.6702114012451295
+Simulated financial,0.25,reverse,48,0.5458976347317923
+Simulated financial,0.25,cp,48,0.8748117857796325
+Simulated financial,0.25,uniform,49,0.8592389685643294
+Simulated financial,0.25,adk,49,0.8843323466373516
+Simulated financial,0.25,random,49,0.8432042241780179
+Simulated financial,0.25,reverse,49,0.697960964243619
+Simulated financial,0.25,cp,49,0.8811121818543214
+Simulated financial,0.25,uniform,50,0.8746104560659353
+Simulated financial,0.25,adk,50,0.9054174829917148
+Simulated financial,0.25,random,50,0.6311093361960949
+Simulated financial,0.25,reverse,50,0.5487573370345542
+Simulated financial,0.25,cp,50,0.9039654483530357
+Simulated financial,0.25,uniform,51,0.8518418380403078
+Simulated financial,0.25,adk,51,0.8882232862556009
+Simulated financial,0.25,random,51,0.772721176601857
+Simulated financial,0.25,reverse,51,0.6770930129140225
+Simulated financial,0.25,cp,51,0.8760184749170241
+Simulated financial,0.25,uniform,52,0.862025505526445
+Simulated financial,0.25,adk,52,0.8826876935857534
+Simulated financial,0.25,random,52,0.86659673343382
+Simulated financial,0.25,reverse,52,0.664203061234985
+Simulated financial,0.25,cp,52,0.8907648965193138
+Simulated financial,0.25,uniform,53,0.859032914844601
+Simulated financial,0.25,adk,53,0.8841808045624096
+Simulated financial,0.25,random,53,0.8624856655796149
+Simulated financial,0.25,reverse,53,0.4626210019404645
+Simulated financial,0.25,cp,53,0.8840564515162942
+Simulated financial,0.25,uniform,54,0.8307688199767504
+Simulated financial,0.25,adk,54,0.837907073127975
+Simulated financial,0.25,random,54,0.6881605415989202
+Simulated financial,0.25,reverse,54,0.6248486399769231
+Simulated financial,0.25,cp,54,0.8521191233022061
+Simulated financial,0.25,uniform,55,0.8788170616846044
+Simulated financial,0.25,adk,55,0.8886584308078171
+Simulated financial,0.25,random,55,0.8863545665070296
+Simulated financial,0.25,reverse,55,0.6535233214615888
+Simulated financial,0.25,cp,55,0.9017040895052297
+Simulated financial,0.25,uniform,56,0.8664646744425024
+Simulated financial,0.25,adk,56,0.8843379996825994
+Simulated financial,0.25,random,56,0.8914212191106566
+Simulated financial,0.25,reverse,56,0.6609136080591698
+Simulated financial,0.25,cp,56,0.8841348158138554
+Simulated healthcare,0.05,uniform,42,0.8423083129875488
+Simulated healthcare,0.05,adk,42,0.8622409429485203
+Simulated healthcare,0.05,random,42,0.8380144720950741
+Simulated healthcare,0.05,reverse,42,0.8070489750861725
+Simulated healthcare,0.05,cp,42,0.8605815500806504
+Simulated healthcare,0.05,uniform,43,0.8276718447261058
+Simulated healthcare,0.05,adk,43,0.8465504794914982
+Simulated healthcare,0.05,random,43,0.8041756000914925
+Simulated healthcare,0.05,reverse,43,0.7951887498962777
+Simulated healthcare,0.05,cp,43,0.8473159889812013
+Simulated healthcare,0.05,uniform,44,0.8174269098292297
+Simulated healthcare,0.05,adk,44,0.8264842630478542
+Simulated healthcare,0.05,random,44,0.826876604302352
+Simulated healthcare,0.05,reverse,44,0.7928288137245875
+Simulated healthcare,0.05,cp,44,0.8307807030194387
+Simulated healthcare,0.05,uniform,45,0.8323856851408343
+Simulated healthcare,0.05,adk,45,0.8532322564523662
+Simulated healthcare,0.05,random,45,0.8301966849224537
+Simulated healthcare,0.05,reverse,45,0.811983446931545
+Simulated healthcare,0.05,cp,45,0.8576140407902181
+Simulated healthcare,0.05,uniform,46,0.8481960151878005
+Simulated healthcare,0.05,adk,46,0.8355084009723522
+Simulated healthcare,0.05,random,46,0.8180638545202085
+Simulated healthcare,0.05,reverse,46,0.8036663256479424
+Simulated healthcare,0.05,cp,46,0.8382840341766735
+Simulated healthcare,0.05,uniform,47,0.8358898243440697
+Simulated healthcare,0.05,adk,47,0.8560581569481915
+Simulated healthcare,0.05,random,47,0.8198713901298242
+Simulated healthcare,0.05,reverse,47,0.7927155277155744
+Simulated healthcare,0.05,cp,47,0.8613521451201134
+Simulated healthcare,0.05,uniform,48,0.8339511979989453
+Simulated healthcare,0.05,adk,48,0.8378062099737155
+Simulated healthcare,0.05,random,48,0.8405414249536025
+Simulated healthcare,0.05,reverse,48,0.8172228667235405
+Simulated healthcare,0.05,cp,48,0.8351913618108373
+Simulated healthcare,0.05,uniform,49,0.8014997401950501
+Simulated healthcare,0.05,adk,49,0.8249400789869845
+Simulated healthcare,0.05,random,49,0.7908937838832768
+Simulated healthcare,0.05,reverse,49,0.7874158087954091
+Simulated healthcare,0.05,cp,49,0.8274286067709359
+Simulated healthcare,0.05,uniform,50,0.817861260269938
+Simulated healthcare,0.05,adk,50,0.8226758583931106
+Simulated healthcare,0.05,random,50,0.7971645812662871
+Simulated healthcare,0.05,reverse,50,0.780312910572897
+Simulated healthcare,0.05,cp,50,0.8254594958882331
+Simulated healthcare,0.05,uniform,51,0.8250354523950814
+Simulated healthcare,0.05,adk,51,0.8417597850590043
+Simulated healthcare,0.05,random,51,0.8172194136498825
+Simulated healthcare,0.05,reverse,51,0.7767811003874688
+Simulated healthcare,0.05,cp,51,0.8397659299658742
+Simulated healthcare,0.05,uniform,52,0.823835039312187
+Simulated healthcare,0.05,adk,52,0.8315875518441633
+Simulated healthcare,0.05,random,52,0.8181704245961992
+Simulated healthcare,0.05,reverse,52,0.8000832048388065
+Simulated healthcare,0.05,cp,52,0.8315392259519151
+Simulated healthcare,0.05,uniform,53,0.8217158818640602
+Simulated healthcare,0.05,adk,53,0.8462041266763638
+Simulated healthcare,0.05,random,53,0.8256847971181325
+Simulated healthcare,0.05,reverse,53,0.785165818906377
+Simulated healthcare,0.05,cp,53,0.8447789553247582
+Simulated healthcare,0.05,uniform,54,0.8184581481647051
+Simulated healthcare,0.05,adk,54,0.8533942640352193
+Simulated healthcare,0.05,random,54,0.8392192742838451
+Simulated healthcare,0.05,reverse,54,0.797841340101902
+Simulated healthcare,0.05,cp,54,0.8572001493860903
+Simulated healthcare,0.05,uniform,55,0.8318557074461241
+Simulated healthcare,0.05,adk,55,0.840430739575143
+Simulated healthcare,0.05,random,55,0.832798470563164
+Simulated healthcare,0.05,reverse,55,0.7772418950586681
+Simulated healthcare,0.05,cp,55,0.8440752451122022
+Simulated healthcare,0.05,uniform,56,0.8003941508025678
+Simulated healthcare,0.05,adk,56,0.8285103330507093
+Simulated healthcare,0.05,random,56,0.8033936131409516
+Simulated healthcare,0.05,reverse,56,0.7704278350963915
+Simulated healthcare,0.05,cp,56,0.829983231192413
+Simulated healthcare,0.1,uniform,42,0.8437868266452035
+Simulated healthcare,0.1,adk,42,0.8371013564945515
+Simulated healthcare,0.1,random,42,0.8226210625943424
+Simulated healthcare,0.1,reverse,42,0.8063456661796631
+Simulated healthcare,0.1,cp,42,0.8315326131595406
+Simulated healthcare,0.1,uniform,43,0.8039793566024291
+Simulated healthcare,0.1,adk,43,0.8179295501889221
+Simulated healthcare,0.1,random,43,0.7863583244205797
+Simulated healthcare,0.1,reverse,43,0.7699145285566918
+Simulated healthcare,0.1,cp,43,0.8166885190248572
+Simulated healthcare,0.1,uniform,44,0.8246193428840561
+Simulated healthcare,0.1,adk,44,0.8251431639276545
+Simulated healthcare,0.1,random,44,0.8225541473372866
+Simulated healthcare,0.1,reverse,44,0.7956012572793754
+Simulated healthcare,0.1,cp,44,0.8294303283830048
+Simulated healthcare,0.1,uniform,45,0.8337998946118783
+Simulated healthcare,0.1,adk,45,0.8356562853211289
+Simulated healthcare,0.1,random,45,0.8337506425580092
+Simulated healthcare,0.1,reverse,45,0.8148304162584564
+Simulated healthcare,0.1,cp,45,0.8371733767496589
+Simulated healthcare,0.1,uniform,46,0.8501346965190169
+Simulated healthcare,0.1,adk,46,0.8409166721415677
+Simulated healthcare,0.1,random,46,0.8192443476368827
+Simulated healthcare,0.1,reverse,46,0.7819176830261779
+Simulated healthcare,0.1,cp,46,0.8390037881451216
+Simulated healthcare,0.1,uniform,47,0.823512458891244
+Simulated healthcare,0.1,adk,47,0.8209119360161672
+Simulated healthcare,0.1,random,47,0.8175817292588085
+Simulated healthcare,0.1,reverse,47,0.7858672401548557
+Simulated healthcare,0.1,cp,47,0.8238292687747584
+Simulated healthcare,0.1,uniform,48,0.8159208244894682
+Simulated healthcare,0.1,adk,48,0.811723083701307
+Simulated healthcare,0.1,random,48,0.8226316338137816
+Simulated healthcare,0.1,reverse,48,0.7892865158085196
+Simulated healthcare,0.1,cp,48,0.8130304133420687
+Simulated healthcare,0.1,uniform,49,0.8033548389469423
+Simulated healthcare,0.1,adk,49,0.8008162994803151
+Simulated healthcare,0.1,random,49,0.7876318676451615
+Simulated healthcare,0.1,reverse,49,0.7747783548645135
+Simulated healthcare,0.1,cp,49,0.7998881098831122
+Simulated healthcare,0.1,uniform,50,0.7925447640499921
+Simulated healthcare,0.1,adk,50,0.8054148440475525
+Simulated healthcare,0.1,random,50,0.7797864019476954
+Simulated healthcare,0.1,reverse,50,0.7722736325093225
+Simulated healthcare,0.1,cp,50,0.8044927038905783
+Simulated healthcare,0.1,uniform,51,0.8260311170837888
+Simulated healthcare,0.1,adk,51,0.8259744972654258
+Simulated healthcare,0.1,random,51,0.8050045873824008
+Simulated healthcare,0.1,reverse,51,0.78852889127638
+Simulated healthcare,0.1,cp,51,0.8267524444615786
+Simulated healthcare,0.1,uniform,52,0.8094103234702112
+Simulated healthcare,0.1,adk,52,0.8073552814937277
+Simulated healthcare,0.1,random,52,0.8078474418867952
+Simulated healthcare,0.1,reverse,52,0.7594070186421573
+Simulated healthcare,0.1,cp,52,0.812775254267408
+Simulated healthcare,0.1,uniform,53,0.8098083965958276
+Simulated healthcare,0.1,adk,53,0.8151935514203827
+Simulated healthcare,0.1,random,53,0.8147402179195014
+Simulated healthcare,0.1,reverse,53,0.785313574387065
+Simulated healthcare,0.1,cp,53,0.8162915221626323
+Simulated healthcare,0.1,uniform,54,0.821105944506966
+Simulated healthcare,0.1,adk,54,0.8098424540698709
+Simulated healthcare,0.1,random,54,0.827310602484423
+Simulated healthcare,0.1,reverse,54,0.7953861390058513
+Simulated healthcare,0.1,cp,54,0.802953770613979
+Simulated healthcare,0.1,uniform,55,0.8143102429591451
+Simulated healthcare,0.1,adk,55,0.8114696095847493
+Simulated healthcare,0.1,random,55,0.8030258238849978
+Simulated healthcare,0.1,reverse,55,0.771024073990457
+Simulated healthcare,0.1,cp,55,0.8106746597413921
+Simulated healthcare,0.1,uniform,56,0.7872707786125233
+Simulated healthcare,0.1,adk,56,0.7970257069386831
+Simulated healthcare,0.1,random,56,0.7676390856935966
+Simulated healthcare,0.1,reverse,56,0.7505648790505273
+Simulated healthcare,0.1,cp,56,0.7937478499527224
+Simulated healthcare,0.25,uniform,42,0.6377099686168816
+Simulated healthcare,0.25,adk,42,0.7851111625208056
+Simulated healthcare,0.25,random,42,0.6090263917614835
+Simulated healthcare,0.25,reverse,42,0.5408082626906228
+Simulated healthcare,0.25,cp,42,0.7808326363724705
+Simulated healthcare,0.25,uniform,43,0.6095476763421288
+Simulated healthcare,0.25,adk,43,0.7320139105387644
+Simulated healthcare,0.25,random,43,0.558989113061447
+Simulated healthcare,0.25,reverse,43,0.5568721299630482
+Simulated healthcare,0.25,cp,43,0.7333180862421081
+Simulated healthcare,0.25,uniform,44,0.6716580695527459
+Simulated healthcare,0.25,adk,44,0.7436649146495891
+Simulated healthcare,0.25,random,44,0.7380765600248869
+Simulated healthcare,0.25,reverse,44,0.5730193745102998
+Simulated healthcare,0.25,cp,44,0.7529606304138352
+Simulated healthcare,0.25,uniform,45,0.6412215943628825
+Simulated healthcare,0.25,adk,45,0.7900472578785835
+Simulated healthcare,0.25,random,45,0.6203698021364334
+Simulated healthcare,0.25,reverse,45,0.5685012092338836
+Simulated healthcare,0.25,cp,45,0.7754432821204962
+Simulated healthcare,0.25,uniform,46,0.6556130428539853
+Simulated healthcare,0.25,adk,46,0.7683537691627917
+Simulated healthcare,0.25,random,46,0.6573228841485272
+Simulated healthcare,0.25,reverse,46,0.5574536343567147
+Simulated healthcare,0.25,cp,46,0.7569633581523525
+Simulated healthcare,0.25,uniform,47,0.6513543502677264
+Simulated healthcare,0.25,adk,47,0.7641687622594842
+Simulated healthcare,0.25,random,47,0.6519197154039715
+Simulated healthcare,0.25,reverse,47,0.5770374970641059
+Simulated healthcare,0.25,cp,47,0.76968771091825
+Simulated healthcare,0.25,uniform,48,0.6334368555516123
+Simulated healthcare,0.25,adk,48,0.7553457690650649
+Simulated healthcare,0.25,random,48,0.7042509172257693
+Simulated healthcare,0.25,reverse,48,0.5156369829964077
+Simulated healthcare,0.25,cp,48,0.7619355716993743
+Simulated healthcare,0.25,uniform,49,0.616651347316967
+Simulated healthcare,0.25,adk,49,0.7521088398725914
+Simulated healthcare,0.25,random,49,0.6276042357927698
+Simulated healthcare,0.25,reverse,49,0.5511293326946354
+Simulated healthcare,0.25,cp,49,0.7380784117467449
+Simulated healthcare,0.25,uniform,50,0.6456866523081739
+Simulated healthcare,0.25,adk,50,0.7333255594414343
+Simulated healthcare,0.25,random,50,0.5783544883052187
+Simulated healthcare,0.25,reverse,50,0.5056970059578214
+Simulated healthcare,0.25,cp,50,0.736247331593258
+Simulated healthcare,0.25,uniform,51,0.6741427892304539
+Simulated healthcare,0.25,adk,51,0.7651589820657705
+Simulated healthcare,0.25,random,51,0.6876010724696582
+Simulated healthcare,0.25,reverse,51,0.5927536009853318
+Simulated healthcare,0.25,cp,51,0.7605545740516404
+Simulated healthcare,0.25,uniform,52,0.6505523803128379
+Simulated healthcare,0.25,adk,52,0.787999940448091
+Simulated healthcare,0.25,random,52,0.6847263077640885
+Simulated healthcare,0.25,reverse,52,0.5231343775464228
+Simulated healthcare,0.25,cp,52,0.7824314191002958
+Simulated healthcare,0.25,uniform,53,0.6166739869655803
+Simulated healthcare,0.25,adk,53,0.7648974776738359
+Simulated healthcare,0.25,random,53,0.6523698946764436
+Simulated healthcare,0.25,reverse,53,0.4665859899965489
+Simulated healthcare,0.25,cp,53,0.7557962385447256
+Simulated healthcare,0.25,uniform,54,0.6384739636137701
+Simulated healthcare,0.25,adk,54,0.7651731695603949
+Simulated healthcare,0.25,random,54,0.6968632789347904
+Simulated healthcare,0.25,reverse,54,0.568571710686022
+Simulated healthcare,0.25,cp,54,0.7593011623715886
+Simulated healthcare,0.25,uniform,55,0.6614124224537544
+Simulated healthcare,0.25,adk,55,0.7265334390159166
+Simulated healthcare,0.25,random,55,0.6756283356325641
+Simulated healthcare,0.25,reverse,55,0.6007486264700594
+Simulated healthcare,0.25,cp,55,0.7340953493132626
+Simulated healthcare,0.25,uniform,56,0.6358256973821015
+Simulated healthcare,0.25,adk,56,0.707020039434543
+Simulated healthcare,0.25,random,56,0.6776399872264556
+Simulated healthcare,0.25,reverse,56,0.5545237332654884
+Simulated healthcare,0.25,cp,56,0.719366569079934
+CASC (Census),0.05,uniform,42,0.9910108792706762
+CASC (Census),0.05,adk,42,0.991694119866371
+CASC (Census),0.05,random,42,0.9910082535996729
+CASC (Census),0.05,reverse,42,0.9772065677514972
+CASC (Census),0.05,cp,42,0.991458797171463
+CASC (Census),0.05,uniform,43,0.9861840317947671
+CASC (Census),0.05,adk,43,0.9887321816475405
+CASC (Census),0.05,random,43,0.9833309905704887
+CASC (Census),0.05,reverse,43,0.9808592264655157
+CASC (Census),0.05,cp,43,0.9889882820415533
+CASC (Census),0.05,uniform,44,0.986057387280794
+CASC (Census),0.05,adk,44,0.9882417667560004
+CASC (Census),0.05,random,44,0.9845198109836834
+CASC (Census),0.05,reverse,44,0.976670469326001
+CASC (Census),0.05,cp,44,0.9881007673067613
+CASC (Census),0.05,uniform,45,0.9794159298686576
+CASC (Census),0.05,adk,45,0.979497252890478
+CASC (Census),0.05,random,45,0.9728609036680863
+CASC (Census),0.05,reverse,45,0.9712762879410003
+CASC (Census),0.05,cp,45,0.9800120708483394
+CASC (Census),0.05,uniform,46,0.9863253380451004
+CASC (Census),0.05,adk,46,0.9881213213591088
+CASC (Census),0.05,random,46,0.976309879606431
+CASC (Census),0.05,reverse,46,0.9792243723956491
+CASC (Census),0.05,cp,46,0.9880571773361537
+CASC (Census),0.05,uniform,47,0.9864514283067417
+CASC (Census),0.05,adk,47,0.9885873877024113
+CASC (Census),0.05,random,47,0.981369904396992
+CASC (Census),0.05,reverse,47,0.9782565508895413
+CASC (Census),0.05,cp,47,0.9885418743600083
+CASC (Census),0.05,uniform,48,0.9826571337661572
+CASC (Census),0.05,adk,48,0.9827746402026015
+CASC (Census),0.05,random,48,0.9827836200189968
+CASC (Census),0.05,reverse,48,0.968352335639248
+CASC (Census),0.05,cp,48,0.9827024468259291
+CASC (Census),0.05,uniform,49,0.9862083001096262
+CASC (Census),0.05,adk,49,0.9870246948982175
+CASC (Census),0.05,random,49,0.9719025872642278
+CASC (Census),0.05,reverse,49,0.9761912706969682
+CASC (Census),0.05,cp,49,0.986827940688973
+CASC (Census),0.05,uniform,50,0.9915699925158122
+CASC (Census),0.05,adk,50,0.9945239448212874
+CASC (Census),0.05,random,50,0.981407158175382
+CASC (Census),0.05,reverse,50,0.9824839221656358
+CASC (Census),0.05,cp,50,0.994356066982613
+CASC (Census),0.05,uniform,51,0.9890814211426814
+CASC (Census),0.05,adk,51,0.9905706332202694
+CASC (Census),0.05,random,51,0.9842348455618248
+CASC (Census),0.05,reverse,51,0.9796411945569703
+CASC (Census),0.05,cp,51,0.9906959629294578
+CASC (Census),0.05,uniform,52,0.9920773268931634
+CASC (Census),0.05,adk,52,0.9929895723865194
+CASC (Census),0.05,random,52,0.9857317240286135
+CASC (Census),0.05,reverse,52,0.97877001818695
+CASC (Census),0.05,cp,52,0.99285880957578
+CASC (Census),0.05,uniform,53,0.9907809093125394
+CASC (Census),0.05,adk,53,0.9921072284883845
+CASC (Census),0.05,random,53,0.990985858075904
+CASC (Census),0.05,reverse,53,0.981141597015868
+CASC (Census),0.05,cp,53,0.9917578136903278
+CASC (Census),0.05,uniform,54,0.9881592086461175
+CASC (Census),0.05,adk,54,0.9880016725225946
+CASC (Census),0.05,random,54,0.9839199623019905
+CASC (Census),0.05,reverse,54,0.9771469629193983
+CASC (Census),0.05,cp,54,0.9878356748947252
+CASC (Census),0.05,uniform,55,0.9879208963910535
+CASC (Census),0.05,adk,55,0.990826765799692
+CASC (Census),0.05,random,55,0.9886462555053417
+CASC (Census),0.05,reverse,55,0.9780629691469448
+CASC (Census),0.05,cp,55,0.9909103254749082
+CASC (Census),0.05,uniform,56,0.9866570345867286
+CASC (Census),0.05,adk,56,0.9888720480252755
+CASC (Census),0.05,random,56,0.9795609954632118
+CASC (Census),0.05,reverse,56,0.9773984014220691
+CASC (Census),0.05,cp,56,0.9891210131696905
+CASC (Census),0.1,uniform,42,0.9839634794491361
+CASC (Census),0.1,adk,42,0.9885339242632833
+CASC (Census),0.1,random,42,0.9853638309802369
+CASC (Census),0.1,reverse,42,0.9258641484955095
+CASC (Census),0.1,cp,42,0.9873913078171109
+CASC (Census),0.1,uniform,43,0.9817589305039092
+CASC (Census),0.1,adk,43,0.983759594405743
+CASC (Census),0.1,random,43,0.9618747759710804
+CASC (Census),0.1,reverse,43,0.9259478068425747
+CASC (Census),0.1,cp,43,0.9848235762614694
+CASC (Census),0.1,uniform,44,0.976286573546563
+CASC (Census),0.1,adk,44,0.9819955720293739
+CASC (Census),0.1,random,44,0.9739191406224154
+CASC (Census),0.1,reverse,44,0.9341350045090983
+CASC (Census),0.1,cp,44,0.9829963743771605
+CASC (Census),0.1,uniform,45,0.9719900775390287
+CASC (Census),0.1,adk,45,0.9769082086801091
+CASC (Census),0.1,random,45,0.928300590257636
+CASC (Census),0.1,reverse,45,0.9261943260662078
+CASC (Census),0.1,cp,45,0.9778368610112738
+CASC (Census),0.1,uniform,46,0.9780744081915937
+CASC (Census),0.1,adk,46,0.9863029711643434
+CASC (Census),0.1,random,46,0.9231950064268328
+CASC (Census),0.1,reverse,46,0.9405283899191429
+CASC (Census),0.1,cp,46,0.9861295988907547
+CASC (Census),0.1,uniform,47,0.9781103747572533
+CASC (Census),0.1,adk,47,0.9847520241729176
+CASC (Census),0.1,random,47,0.9170008600934921
+CASC (Census),0.1,reverse,47,0.909124578013139
+CASC (Census),0.1,cp,47,0.984709168454292
+CASC (Census),0.1,uniform,48,0.9687944429305448
+CASC (Census),0.1,adk,48,0.9786647612994521
+CASC (Census),0.1,random,48,0.9730399362394655
+CASC (Census),0.1,reverse,48,0.9289440971716528
+CASC (Census),0.1,cp,48,0.9770999898209796
+CASC (Census),0.1,uniform,49,0.9761891190208749
+CASC (Census),0.1,adk,49,0.9837633842339991
+CASC (Census),0.1,random,49,0.9199940555960163
+CASC (Census),0.1,reverse,49,0.9183738428659186
+CASC (Census),0.1,cp,49,0.982902754580073
+CASC (Census),0.1,uniform,50,0.9803080949594187
+CASC (Census),0.1,adk,50,0.9889245410878713
+CASC (Census),0.1,random,50,0.9275062274737618
+CASC (Census),0.1,reverse,50,0.9209502056292114
+CASC (Census),0.1,cp,50,0.9897302228508256
+CASC (Census),0.1,uniform,51,0.9818467630430066
+CASC (Census),0.1,adk,51,0.9860667242168324
+CASC (Census),0.1,random,51,0.9408886606097184
+CASC (Census),0.1,reverse,51,0.9183710794970324
+CASC (Census),0.1,cp,51,0.9858036088749296
+CASC (Census),0.1,uniform,52,0.9784580933146912
+CASC (Census),0.1,adk,52,0.9893509307723496
+CASC (Census),0.1,random,52,0.9416953495688057
+CASC (Census),0.1,reverse,52,0.9323829581103859
+CASC (Census),0.1,cp,52,0.988791744104002
+CASC (Census),0.1,uniform,53,0.9820025198759346
+CASC (Census),0.1,adk,53,0.9879336125386883
+CASC (Census),0.1,random,53,0.979008180754142
+CASC (Census),0.1,reverse,53,0.9314039531739785
+CASC (Census),0.1,cp,53,0.9878723373477941
+CASC (Census),0.1,uniform,54,0.9791685586804291
+CASC (Census),0.1,adk,54,0.9848542807286012
+CASC (Census),0.1,random,54,0.9451693176393381
+CASC (Census),0.1,reverse,54,0.9186383854812442
+CASC (Census),0.1,cp,54,0.9827915313667903
+CASC (Census),0.1,uniform,55,0.9806028191998886
+CASC (Census),0.1,adk,55,0.9844246004561964
+CASC (Census),0.1,random,55,0.9825560811540156
+CASC (Census),0.1,reverse,55,0.9201410476747998
+CASC (Census),0.1,cp,55,0.9857592308451151
+CASC (Census),0.1,uniform,56,0.9772709502049001
+CASC (Census),0.1,adk,56,0.9835557398392945
+CASC (Census),0.1,random,56,0.9149286513597257
+CASC (Census),0.1,reverse,56,0.9273123846630411
+CASC (Census),0.1,cp,56,0.9844516550859705
+CASC (Census),0.25,uniform,42,0.9360647644192098
+CASC (Census),0.25,adk,42,0.9685982504301806
+CASC (Census),0.25,random,42,0.9552052165840829
+CASC (Census),0.25,reverse,42,0.7342703553660044
+CASC (Census),0.25,cp,42,0.9641216649712473
+CASC (Census),0.25,uniform,43,0.9179992408664308
+CASC (Census),0.25,adk,43,0.9596334257284124
+CASC (Census),0.25,random,43,0.8949190855694911
+CASC (Census),0.25,reverse,43,0.7516121853787444
+CASC (Census),0.25,cp,43,0.9579623873135873
+CASC (Census),0.25,uniform,44,0.9319754784887161
+CASC (Census),0.25,adk,44,0.9580931095894878
+CASC (Census),0.25,random,44,0.9276147808593502
+CASC (Census),0.25,reverse,44,0.719405700053898
+CASC (Census),0.25,cp,44,0.9585864311854895
+CASC (Census),0.25,uniform,45,0.9157616794013579
+CASC (Census),0.25,adk,45,0.9457229205326958
+CASC (Census),0.25,random,45,0.7433655614403097
+CASC (Census),0.25,reverse,45,0.7228764566384747
+CASC (Census),0.25,cp,45,0.9448823491010929
+CASC (Census),0.25,uniform,46,0.9270949564918571
+CASC (Census),0.25,adk,46,0.9568195824785932
+CASC (Census),0.25,random,46,0.7253341969499714
+CASC (Census),0.25,reverse,46,0.725913383422586
+CASC (Census),0.25,cp,46,0.9559097095438742
+CASC (Census),0.25,uniform,47,0.9225863024721037
+CASC (Census),0.25,adk,47,0.9590590801340773
+CASC (Census),0.25,random,47,0.6712849148844509
+CASC (Census),0.25,reverse,47,0.665575234836776
+CASC (Census),0.25,cp,47,0.9589481083713984
+CASC (Census),0.25,uniform,48,0.9080833602398903
+CASC (Census),0.25,adk,48,0.9472842884158894
+CASC (Census),0.25,random,48,0.9281102575482941
+CASC (Census),0.25,reverse,48,0.6649412925672751
+CASC (Census),0.25,cp,48,0.9479243885706492
+CASC (Census),0.25,uniform,49,0.9229808726248737
+CASC (Census),0.25,adk,49,0.9529799718146752
+CASC (Census),0.25,random,49,0.7561635554852904
+CASC (Census),0.25,reverse,49,0.6995043097949267
+CASC (Census),0.25,cp,49,0.9483064784693523
+CASC (Census),0.25,uniform,50,0.9212181076419174
+CASC (Census),0.25,adk,50,0.9482918407058085
+CASC (Census),0.25,random,50,0.7104992727370796
+CASC (Census),0.25,reverse,50,0.7098395614599002
+CASC (Census),0.25,cp,50,0.9457725749695085
+CASC (Census),0.25,uniform,51,0.9280353024455981
+CASC (Census),0.25,adk,51,0.9523096749805989
+CASC (Census),0.25,random,51,0.830744394838014
+CASC (Census),0.25,reverse,51,0.7531293415904862
+CASC (Census),0.25,cp,51,0.9527262288907593
+CASC (Census),0.25,uniform,52,0.9220408702381847
+CASC (Census),0.25,adk,52,0.9604854117478897
+CASC (Census),0.25,random,52,0.769353912900121
+CASC (Census),0.25,reverse,52,0.6933602022654608
+CASC (Census),0.25,cp,52,0.9631841690243004
+CASC (Census),0.25,uniform,53,0.9120625536551069
+CASC (Census),0.25,adk,53,0.9567602158200164
+CASC (Census),0.25,random,53,0.9140087536847419
+CASC (Census),0.25,reverse,53,0.7189934362083257
+CASC (Census),0.25,cp,53,0.9570212568885368
+CASC (Census),0.25,uniform,54,0.9144107229397802
+CASC (Census),0.25,adk,54,0.9405645932073812
+CASC (Census),0.25,random,54,0.8138944447524998
+CASC (Census),0.25,reverse,54,0.7644904854818371
+CASC (Census),0.25,cp,54,0.9428994309792607
+CASC (Census),0.25,uniform,55,0.9127368886535744
+CASC (Census),0.25,adk,55,0.9548239721962285
+CASC (Census),0.25,random,55,0.9166414949727634
+CASC (Census),0.25,reverse,55,0.7353140575859052
+CASC (Census),0.25,cp,55,0.9545572404961048
+CASC (Census),0.25,uniform,56,0.9057111694966665
+CASC (Census),0.25,adk,56,0.9438016241474436
+CASC (Census),0.25,random,56,0.8136708824891989
+CASC (Census),0.25,reverse,56,0.7366151166526396
+CASC (Census),0.25,cp,56,0.9418015159908916
+Diamonds (3000-row sample),0.05,uniform,42,0.847847000648608
+Diamonds (3000-row sample),0.05,adk,42,0.849678693343469
+Diamonds (3000-row sample),0.05,random,42,0.8505005597412707
+Diamonds (3000-row sample),0.05,reverse,42,0.8441477469263787
+Diamonds (3000-row sample),0.05,cp,42,0.8530737124198825
+Diamonds (3000-row sample),0.05,uniform,43,0.8468012454299888
+Diamonds (3000-row sample),0.05,adk,43,0.8403482818678398
+Diamonds (3000-row sample),0.05,random,43,0.8413398404766956
+Diamonds (3000-row sample),0.05,reverse,43,0.8493398300485745
+Diamonds (3000-row sample),0.05,cp,43,0.8520925216209181
+Diamonds (3000-row sample),0.05,uniform,44,0.8609276552663535
+Diamonds (3000-row sample),0.05,adk,44,0.8615482030301083
+Diamonds (3000-row sample),0.05,random,44,0.8261042306250651
+Diamonds (3000-row sample),0.05,reverse,44,0.8477749443126285
+Diamonds (3000-row sample),0.05,cp,44,0.8656990895112671
+Diamonds (3000-row sample),0.05,uniform,45,0.8509019178346388
+Diamonds (3000-row sample),0.05,adk,45,0.851800675184853
+Diamonds (3000-row sample),0.05,random,45,0.8304550405569218
+Diamonds (3000-row sample),0.05,reverse,45,0.8525462025289776
+Diamonds (3000-row sample),0.05,cp,45,0.8480150268086512
+Diamonds (3000-row sample),0.05,uniform,46,0.8485297441445394
+Diamonds (3000-row sample),0.05,adk,46,0.8469995926778369
+Diamonds (3000-row sample),0.05,random,46,0.8276055673697448
+Diamonds (3000-row sample),0.05,reverse,46,0.8427745749335762
+Diamonds (3000-row sample),0.05,cp,46,0.8484408003474087
+Diamonds (3000-row sample),0.05,uniform,47,0.864030974548365
+Diamonds (3000-row sample),0.05,adk,47,0.8508535180485166
+Diamonds (3000-row sample),0.05,random,47,0.8328614240584633
+Diamonds (3000-row sample),0.05,reverse,47,0.8619990245618107
+Diamonds (3000-row sample),0.05,cp,47,0.8518206195809724
+Diamonds (3000-row sample),0.05,uniform,48,0.8553418808385523
+Diamonds (3000-row sample),0.05,adk,48,0.8530469840998528
+Diamonds (3000-row sample),0.05,random,48,0.8625316102707885
+Diamonds (3000-row sample),0.05,reverse,48,0.8597400593655309
+Diamonds (3000-row sample),0.05,cp,48,0.8564200013592684
+Diamonds (3000-row sample),0.05,uniform,49,0.8616750200751622
+Diamonds (3000-row sample),0.05,adk,49,0.8561259471418974
+Diamonds (3000-row sample),0.05,random,49,0.8456794160790858
+Diamonds (3000-row sample),0.05,reverse,49,0.8596447835595284
+Diamonds (3000-row sample),0.05,cp,49,0.855084039602082
+Diamonds (3000-row sample),0.05,uniform,50,0.856258244358236
+Diamonds (3000-row sample),0.05,adk,50,0.8553128103588129
+Diamonds (3000-row sample),0.05,random,50,0.8630077564812132
+Diamonds (3000-row sample),0.05,reverse,50,0.8663056550797807
+Diamonds (3000-row sample),0.05,cp,50,0.8568620632446401
+Diamonds (3000-row sample),0.05,uniform,51,0.8496364284978837
+Diamonds (3000-row sample),0.05,adk,51,0.8587963603888017
+Diamonds (3000-row sample),0.05,random,51,0.8625719083637624
+Diamonds (3000-row sample),0.05,reverse,51,0.8547133865936343
+Diamonds (3000-row sample),0.05,cp,51,0.864892884198352
+Diamonds (3000-row sample),0.05,uniform,52,0.8370826530955109
+Diamonds (3000-row sample),0.05,adk,52,0.8497225438322471
+Diamonds (3000-row sample),0.05,random,52,0.8474297975767495
+Diamonds (3000-row sample),0.05,reverse,52,0.8502244298248323
+Diamonds (3000-row sample),0.05,cp,52,0.846021034853593
+Diamonds (3000-row sample),0.05,uniform,53,0.8603881310447512
+Diamonds (3000-row sample),0.05,adk,53,0.8611622711216943
+Diamonds (3000-row sample),0.05,random,53,0.8434976686943982
+Diamonds (3000-row sample),0.05,reverse,53,0.8634416569432493
+Diamonds (3000-row sample),0.05,cp,53,0.8629315075913577
+Diamonds (3000-row sample),0.05,uniform,54,0.8593001858069238
+Diamonds (3000-row sample),0.05,adk,54,0.8659797951039044
+Diamonds (3000-row sample),0.05,random,54,0.8318063433010525
+Diamonds (3000-row sample),0.05,reverse,54,0.8487178028875106
+Diamonds (3000-row sample),0.05,cp,54,0.8569804314698052
+Diamonds (3000-row sample),0.05,uniform,55,0.8427376418615063
+Diamonds (3000-row sample),0.05,adk,55,0.8482239184854987
+Diamonds (3000-row sample),0.05,random,55,0.8187777211994811
+Diamonds (3000-row sample),0.05,reverse,55,0.8496647607270584
+Diamonds (3000-row sample),0.05,cp,55,0.8541716385924438
+Diamonds (3000-row sample),0.05,uniform,56,0.864019623569639
+Diamonds (3000-row sample),0.05,adk,56,0.8569415673651477
+Diamonds (3000-row sample),0.05,random,56,0.862999175354895
+Diamonds (3000-row sample),0.05,reverse,56,0.8361949035131946
+Diamonds (3000-row sample),0.05,cp,56,0.8554654806860355
+Diamonds (3000-row sample),0.1,uniform,42,0.8398924826291058
+Diamonds (3000-row sample),0.1,adk,42,0.8236734601435329
+Diamonds (3000-row sample),0.1,random,42,0.8262505877402003
+Diamonds (3000-row sample),0.1,reverse,42,0.8293458341560302
+Diamonds (3000-row sample),0.1,cp,42,0.8306499298422213
+Diamonds (3000-row sample),0.1,uniform,43,0.8146425165273091
+Diamonds (3000-row sample),0.1,adk,43,0.8167892233857355
+Diamonds (3000-row sample),0.1,random,43,0.8107574241337769
+Diamonds (3000-row sample),0.1,reverse,43,0.8331280841363282
+Diamonds (3000-row sample),0.1,cp,43,0.8222906786099274
+Diamonds (3000-row sample),0.1,uniform,44,0.8538081434701484
+Diamonds (3000-row sample),0.1,adk,44,0.8453002669726788
+Diamonds (3000-row sample),0.1,random,44,0.5808290005344854
+Diamonds (3000-row sample),0.1,reverse,44,0.8108026229729363
+Diamonds (3000-row sample),0.1,cp,44,0.8313281554933217
+Diamonds (3000-row sample),0.1,uniform,45,0.8484510434804975
+Diamonds (3000-row sample),0.1,adk,45,0.8376674330411982
+Diamonds (3000-row sample),0.1,random,45,0.7134233405267726
+Diamonds (3000-row sample),0.1,reverse,45,0.8106057920547427
+Diamonds (3000-row sample),0.1,cp,45,0.8276564118227666
+Diamonds (3000-row sample),0.1,uniform,46,0.8261590635487276
+Diamonds (3000-row sample),0.1,adk,46,0.8305385969069639
+Diamonds (3000-row sample),0.1,random,46,0.6624783945773952
+Diamonds (3000-row sample),0.1,reverse,46,0.8058494895613894
+Diamonds (3000-row sample),0.1,cp,46,0.8217909038284429
+Diamonds (3000-row sample),0.1,uniform,47,0.8476781096246884
+Diamonds (3000-row sample),0.1,adk,47,0.8446018078519956
+Diamonds (3000-row sample),0.1,random,47,0.6232457411482043
+Diamonds (3000-row sample),0.1,reverse,47,0.8390677553830427
+Diamonds (3000-row sample),0.1,cp,47,0.8509332037586053
+Diamonds (3000-row sample),0.1,uniform,48,0.8400047300111733
+Diamonds (3000-row sample),0.1,adk,48,0.8483565646184279
+Diamonds (3000-row sample),0.1,random,48,0.8536414360041563
+Diamonds (3000-row sample),0.1,reverse,48,0.8200115152028771
+Diamonds (3000-row sample),0.1,cp,48,0.845435691162364
+Diamonds (3000-row sample),0.1,uniform,49,0.821222935531887
+Diamonds (3000-row sample),0.1,adk,49,0.8323887077160889
+Diamonds (3000-row sample),0.1,random,49,0.7993991795140241
+Diamonds (3000-row sample),0.1,reverse,49,0.807161320590365
+Diamonds (3000-row sample),0.1,cp,49,0.8365992356199309
+Diamonds (3000-row sample),0.1,uniform,50,0.8392029607380033
+Diamonds (3000-row sample),0.1,adk,50,0.8433086197781112
+Diamonds (3000-row sample),0.1,random,50,0.8359830823947337
+Diamonds (3000-row sample),0.1,reverse,50,0.8383035890997494
+Diamonds (3000-row sample),0.1,cp,50,0.829598930762548
+Diamonds (3000-row sample),0.1,uniform,51,0.827581271477997
+Diamonds (3000-row sample),0.1,adk,51,0.8276181868738154
+Diamonds (3000-row sample),0.1,random,51,0.8240169940202402
+Diamonds (3000-row sample),0.1,reverse,51,0.8204797643013506
+Diamonds (3000-row sample),0.1,cp,51,0.8280759928503687
+Diamonds (3000-row sample),0.1,uniform,52,0.8220189118753674
+Diamonds (3000-row sample),0.1,adk,52,0.8316454301916968
+Diamonds (3000-row sample),0.1,random,52,0.8328886473770335
+Diamonds (3000-row sample),0.1,reverse,52,0.8173844798487045
+Diamonds (3000-row sample),0.1,cp,52,0.8269491869917657
+Diamonds (3000-row sample),0.1,uniform,53,0.8294147556509802
+Diamonds (3000-row sample),0.1,adk,53,0.8289002680708785
+Diamonds (3000-row sample),0.1,random,53,0.6813381017292669
+Diamonds (3000-row sample),0.1,reverse,53,0.8295454201327619
+Diamonds (3000-row sample),0.1,cp,53,0.8382392141052302
+Diamonds (3000-row sample),0.1,uniform,54,0.8184599193595709
+Diamonds (3000-row sample),0.1,adk,54,0.8357202999307014
+Diamonds (3000-row sample),0.1,random,54,0.6926724471364111
+Diamonds (3000-row sample),0.1,reverse,54,0.797207137110816
+Diamonds (3000-row sample),0.1,cp,54,0.8270296226685085
+Diamonds (3000-row sample),0.1,uniform,55,0.8407850737457565
+Diamonds (3000-row sample),0.1,adk,55,0.8303191912340342
+Diamonds (3000-row sample),0.1,random,55,0.6352753032106309
+Diamonds (3000-row sample),0.1,reverse,55,0.851154435598797
+Diamonds (3000-row sample),0.1,cp,55,0.8381373812490602
+Diamonds (3000-row sample),0.1,uniform,56,0.7985170921399355
+Diamonds (3000-row sample),0.1,adk,56,0.812626574683611
+Diamonds (3000-row sample),0.1,random,56,0.8076083624608372
+Diamonds (3000-row sample),0.1,reverse,56,0.8280626415123173
+Diamonds (3000-row sample),0.1,cp,56,0.8039371118892056
+Diamonds (3000-row sample),0.25,uniform,42,0.7004572293306268
+Diamonds (3000-row sample),0.25,adk,42,0.7123102739467597
+Diamonds (3000-row sample),0.25,random,42,0.7093926735020286
+Diamonds (3000-row sample),0.25,reverse,42,0.6973380423628268
+Diamonds (3000-row sample),0.25,cp,42,0.705096320201031
+Diamonds (3000-row sample),0.25,uniform,43,0.6974805383731539
+Diamonds (3000-row sample),0.25,adk,43,0.6841839232195879
+Diamonds (3000-row sample),0.25,random,43,0.7329317843157399
+Diamonds (3000-row sample),0.25,reverse,43,0.6914081461418
+Diamonds (3000-row sample),0.25,cp,43,0.689869137826824
+Diamonds (3000-row sample),0.25,uniform,44,0.6282885882989282
+Diamonds (3000-row sample),0.25,adk,44,0.6073551571138881
+Diamonds (3000-row sample),0.25,random,44,0.0006454446129313673
+Diamonds (3000-row sample),0.25,reverse,44,0.5760507218753548
+Diamonds (3000-row sample),0.25,cp,44,0.5891382191766474
+Diamonds (3000-row sample),0.25,uniform,45,0.6991213193924888
+Diamonds (3000-row sample),0.25,adk,45,0.6817478103913555
+Diamonds (3000-row sample),0.25,random,45,-0.029403221853750106
+Diamonds (3000-row sample),0.25,reverse,45,0.7376393763728633
+Diamonds (3000-row sample),0.25,cp,45,0.668205596715684
+Diamonds (3000-row sample),0.25,uniform,46,0.6516836074905823
+Diamonds (3000-row sample),0.25,adk,46,0.667620232895775
+Diamonds (3000-row sample),0.25,random,46,0.11014664014379116
+Diamonds (3000-row sample),0.25,reverse,46,0.6643372467438028
+Diamonds (3000-row sample),0.25,cp,46,0.681710113697174
+Diamonds (3000-row sample),0.25,uniform,47,0.6707763638100834
+Diamonds (3000-row sample),0.25,adk,47,0.7290270370451637
+Diamonds (3000-row sample),0.25,random,47,-0.22131126421154113
+Diamonds (3000-row sample),0.25,reverse,47,0.6778508611060856
+Diamonds (3000-row sample),0.25,cp,47,0.7297882738428836
+Diamonds (3000-row sample),0.25,uniform,48,0.7110397947374183
+Diamonds (3000-row sample),0.25,adk,48,0.7426028424653734
+Diamonds (3000-row sample),0.25,random,48,0.7418071336559152
+Diamonds (3000-row sample),0.25,reverse,48,0.6313021217939957
+Diamonds (3000-row sample),0.25,cp,48,0.7207773778076105
+Diamonds (3000-row sample),0.25,uniform,49,0.704944409980989
+Diamonds (3000-row sample),0.25,adk,49,0.72580505720412
+Diamonds (3000-row sample),0.25,random,49,0.7038039193137443
+Diamonds (3000-row sample),0.25,reverse,49,0.693171031190308
+Diamonds (3000-row sample),0.25,cp,49,0.7190928867508659
+Diamonds (3000-row sample),0.25,uniform,50,0.7272626823016979
+Diamonds (3000-row sample),0.25,adk,50,0.7366050137342619
+Diamonds (3000-row sample),0.25,random,50,0.7404833388686309
+Diamonds (3000-row sample),0.25,reverse,50,0.7590482955312324
+Diamonds (3000-row sample),0.25,cp,50,0.7376429746598359
+Diamonds (3000-row sample),0.25,uniform,51,0.6105258385650734
+Diamonds (3000-row sample),0.25,adk,51,0.5880162623598078
+Diamonds (3000-row sample),0.25,random,51,0.6373759618831013
+Diamonds (3000-row sample),0.25,reverse,51,0.6170759731621698
+Diamonds (3000-row sample),0.25,cp,51,0.5995881752136929
+Diamonds (3000-row sample),0.25,uniform,52,0.6545130499694218
+Diamonds (3000-row sample),0.25,adk,52,0.6851280763683009
+Diamonds (3000-row sample),0.25,random,52,0.6744498172763975
+Diamonds (3000-row sample),0.25,reverse,52,0.6312215657796975
+Diamonds (3000-row sample),0.25,cp,52,0.6673509400374199
+Diamonds (3000-row sample),0.25,uniform,53,0.6467309701450019
+Diamonds (3000-row sample),0.25,adk,53,0.6725643045604885
+Diamonds (3000-row sample),0.25,random,53,-0.031274430722995517
+Diamonds (3000-row sample),0.25,reverse,53,0.6244678167243445
+Diamonds (3000-row sample),0.25,cp,53,0.6817120066638471
+Diamonds (3000-row sample),0.25,uniform,54,0.6661321195827521
+Diamonds (3000-row sample),0.25,adk,54,0.6749012410095914
+Diamonds (3000-row sample),0.25,random,54,-0.038661074109458404
+Diamonds (3000-row sample),0.25,reverse,54,0.6839403004967826
+Diamonds (3000-row sample),0.25,cp,54,0.6963255547067113
+Diamonds (3000-row sample),0.25,uniform,55,0.714012315828833
+Diamonds (3000-row sample),0.25,adk,55,0.7265164026649881
+Diamonds (3000-row sample),0.25,random,55,-0.15326457871173949
+Diamonds (3000-row sample),0.25,reverse,55,0.6908619196145915
+Diamonds (3000-row sample),0.25,cp,55,0.7260286621504017
+Diamonds (3000-row sample),0.25,uniform,56,0.7103581806686818
+Diamonds (3000-row sample),0.25,adk,56,0.7319237218730243
+Diamonds (3000-row sample),0.25,random,56,0.6591461508794636
+Diamonds (3000-row sample),0.25,reverse,56,0.7286123710639003
+Diamonds (3000-row sample),0.25,cp,56,0.7238535318416149
+Breast cancer,0.05,uniform,42,0.9390789418121791
+Breast cancer,0.05,adk,42,0.9474584118976874
+Breast cancer,0.05,random,42,0.8936918636458993
+Breast cancer,0.05,reverse,42,0.9391613793586518
+Breast cancer,0.05,cp,42,0.982063186943895
+Breast cancer,0.05,uniform,43,0.9334358162261978
+Breast cancer,0.05,adk,43,0.9295528944581493
+Breast cancer,0.05,random,43,0.9282249764346578
+Breast cancer,0.05,reverse,43,0.9243086130531459
+Breast cancer,0.05,cp,43,0.9400046749374221
+Breast cancer,0.05,uniform,44,0.9732019091177174
+Breast cancer,0.05,adk,44,0.9728689095450435
+Breast cancer,0.05,random,44,0.9721227629525073
+Breast cancer,0.05,reverse,44,0.9662656746483178
+Breast cancer,0.05,cp,44,0.9778551176587547
+Breast cancer,0.05,uniform,45,0.8951614062835366
+Breast cancer,0.05,adk,45,0.9115753119027497
+Breast cancer,0.05,random,45,0.8562539558905893
+Breast cancer,0.05,reverse,45,0.8894570579279357
+Breast cancer,0.05,cp,45,0.8951614062835366
+Breast cancer,0.05,uniform,46,0.8640297483552368
+Breast cancer,0.05,adk,46,0.8645147264054752
+Breast cancer,0.05,random,46,0.8805363983736785
+Breast cancer,0.05,reverse,46,0.8425475259238582
+Breast cancer,0.05,cp,46,0.8608950796791489
+Breast cancer,0.05,uniform,47,0.9392324703379245
+Breast cancer,0.05,adk,47,0.9535133548950949
+Breast cancer,0.05,random,47,0.9319497017779297
+Breast cancer,0.05,reverse,47,0.9463120590931581
+Breast cancer,0.05,cp,47,0.9526237961826991
+Breast cancer,0.05,uniform,48,0.9329590209803101
+Breast cancer,0.05,adk,48,0.9502679360927133
+Breast cancer,0.05,random,48,0.9464267678450775
+Breast cancer,0.05,reverse,48,0.9331905452194371
+Breast cancer,0.05,cp,48,0.9329590209803101
+Breast cancer,0.05,uniform,49,0.9435533691983992
+Breast cancer,0.05,adk,49,0.9621602909361814
+Breast cancer,0.05,random,49,0.952516147137653
+Breast cancer,0.05,reverse,49,0.9285415021706077
+Breast cancer,0.05,cp,49,0.9591972476508013
+Breast cancer,0.05,uniform,50,0.9301998809837837
+Breast cancer,0.05,adk,50,0.9661095611176861
+Breast cancer,0.05,random,50,0.9576932870196987
+Breast cancer,0.05,reverse,50,0.9259768819640373
+Breast cancer,0.05,cp,50,0.9651983464689664
+Breast cancer,0.05,uniform,51,0.9525284535522622
+Breast cancer,0.05,adk,51,0.9447441659803977
+Breast cancer,0.05,random,51,0.9076481072488836
+Breast cancer,0.05,reverse,51,0.9497188107920966
+Breast cancer,0.05,cp,51,0.9603581846710554
+Breast cancer,0.05,uniform,52,0.9883845337715333
+Breast cancer,0.05,adk,52,0.9852166200514726
+Breast cancer,0.05,random,52,0.9681319741469206
+Breast cancer,0.05,reverse,52,0.9872014386178194
+Breast cancer,0.05,cp,52,0.9719376245465017
+Breast cancer,0.05,uniform,53,0.9579437135824275
+Breast cancer,0.05,adk,53,0.9620121962069011
+Breast cancer,0.05,random,53,0.9343798093346611
+Breast cancer,0.05,reverse,53,0.9583394891897434
+Breast cancer,0.05,cp,53,0.9594972896497629
+Breast cancer,0.05,uniform,54,0.9373143380715125
+Breast cancer,0.05,adk,54,0.9398149338895373
+Breast cancer,0.05,random,54,0.9111320500525654
+Breast cancer,0.05,reverse,54,0.9481150252693176
+Breast cancer,0.05,cp,54,0.9583143944983687
+Breast cancer,0.05,uniform,55,0.9291327647763826
+Breast cancer,0.05,adk,55,0.933143131698391
+Breast cancer,0.05,random,55,0.9064777921478726
+Breast cancer,0.05,reverse,55,0.9398807977037299
+Breast cancer,0.05,cp,55,0.9369004296199759
+Breast cancer,0.05,uniform,56,0.9449276388130117
+Breast cancer,0.05,adk,56,0.9438573473082321
+Breast cancer,0.05,random,56,0.8463132410536766
+Breast cancer,0.05,reverse,56,0.9415280417719835
+Breast cancer,0.05,cp,56,0.9552801279346774
+Breast cancer,0.1,uniform,42,0.9043988487892035
+Breast cancer,0.1,adk,42,0.9137668252573133
+Breast cancer,0.1,random,42,0.88771036493211
+Breast cancer,0.1,reverse,42,0.8597493194019139
+Breast cancer,0.1,cp,42,0.9436085044318432
+Breast cancer,0.1,uniform,43,0.8924724220989223
+Breast cancer,0.1,adk,43,0.8989655780716702
+Breast cancer,0.1,random,43,0.897672276922632
+Breast cancer,0.1,reverse,43,0.8938574224166126
+Breast cancer,0.1,cp,43,0.8930304024995297
+Breast cancer,0.1,uniform,44,0.9093539958865637
+Breast cancer,0.1,adk,44,0.9330795597452234
+Breast cancer,0.1,random,44,0.876897504015872
+Breast cancer,0.1,reverse,44,0.8864655611578279
+Breast cancer,0.1,cp,44,0.9617427494069586
+Breast cancer,0.1,uniform,45,0.8622257365104457
+Breast cancer,0.1,adk,45,0.8668129119672222
+Breast cancer,0.1,random,45,0.8347989170146197
+Breast cancer,0.1,reverse,45,0.8514616213807922
+Breast cancer,0.1,cp,45,0.8622257365104457
+Breast cancer,0.1,uniform,46,0.8312318388911328
+Breast cancer,0.1,adk,46,0.8657280971822451
+Breast cancer,0.1,random,46,0.9071398114673266
+Breast cancer,0.1,reverse,46,0.813864823688079
+Breast cancer,0.1,cp,46,0.8892833084299817
+Breast cancer,0.1,uniform,47,0.9213707524446364
+Breast cancer,0.1,adk,47,0.9215188177634118
+Breast cancer,0.1,random,47,0.8478963842312183
+Breast cancer,0.1,reverse,47,0.9117095567802785
+Breast cancer,0.1,cp,47,0.928979081393144
+Breast cancer,0.1,uniform,48,0.9284406636888163
+Breast cancer,0.1,adk,48,0.9181536633427851
+Breast cancer,0.1,random,48,0.8915797043024605
+Breast cancer,0.1,reverse,48,0.9330160313491745
+Breast cancer,0.1,cp,48,0.9284406636888163
+Breast cancer,0.1,uniform,49,0.8892855850837623
+Breast cancer,0.1,adk,49,0.9058523077067013
+Breast cancer,0.1,random,49,0.9119304831292835
+Breast cancer,0.1,reverse,49,0.8849810829440916
+Breast cancer,0.1,cp,49,0.9085630945239882
+Breast cancer,0.1,uniform,50,0.904633101841347
+Breast cancer,0.1,adk,50,0.9034198825089247
+Breast cancer,0.1,random,50,0.9306029097139071
+Breast cancer,0.1,reverse,50,0.8954361192339835
+Breast cancer,0.1,cp,50,0.9224484131783119
+Breast cancer,0.1,uniform,51,0.9612531525888556
+Breast cancer,0.1,adk,51,0.9447172136694532
+Breast cancer,0.1,random,51,0.8322241080049785
+Breast cancer,0.1,reverse,51,0.9392550030565635
+Breast cancer,0.1,cp,51,0.9202422825068759
+Breast cancer,0.1,uniform,52,0.9605098651288841
+Breast cancer,0.1,adk,52,0.9532617260668506
+Breast cancer,0.1,random,52,0.8678615261560931
+Breast cancer,0.1,reverse,52,0.9294052883971282
+Breast cancer,0.1,cp,52,0.917119679507473
+Breast cancer,0.1,uniform,53,0.9355664861888626
+Breast cancer,0.1,adk,53,0.9429509234217441
+Breast cancer,0.1,random,53,0.8253687904034933
+Breast cancer,0.1,reverse,53,0.928150855170449
+Breast cancer,0.1,cp,53,0.9212541116534038
+Breast cancer,0.1,uniform,54,0.9155560428769061
+Breast cancer,0.1,adk,54,0.9255355193062627
+Breast cancer,0.1,random,54,0.8739716980452105
+Breast cancer,0.1,reverse,54,0.9082097229194642
+Breast cancer,0.1,cp,54,0.9439509420496883
+Breast cancer,0.1,uniform,55,0.9024521832915614
+Breast cancer,0.1,adk,55,0.8950218402882647
+Breast cancer,0.1,random,55,0.8472256402171312
+Breast cancer,0.1,reverse,55,0.8813335114583551
+Breast cancer,0.1,cp,55,0.9129741539662471
+Breast cancer,0.1,uniform,56,0.8742724220743359
+Breast cancer,0.1,adk,56,0.8818219220822401
+Breast cancer,0.1,random,56,0.7799662167194459
+Breast cancer,0.1,reverse,56,0.8876937209522848
+Breast cancer,0.1,cp,56,0.8864812671390678
+Breast cancer,0.25,uniform,42,0.8437412118236198
+Breast cancer,0.25,adk,42,0.8302535971367294
+Breast cancer,0.25,random,42,0.26318404799948736
+Breast cancer,0.25,reverse,42,0.661651016361588
+Breast cancer,0.25,cp,42,0.6169367987863797
+Breast cancer,0.25,uniform,43,0.7585025667238394
+Breast cancer,0.25,adk,43,0.7606700734346408
+Breast cancer,0.25,random,43,0.8216460380105801
+Breast cancer,0.25,reverse,43,0.7837512931534157
+Breast cancer,0.25,cp,43,0.7650499463962286
+Breast cancer,0.25,uniform,44,0.8329077531693361
+Breast cancer,0.25,adk,44,0.8504477242024538
+Breast cancer,0.25,random,44,0.8727224403297771
+Breast cancer,0.25,reverse,44,0.8762859184707593
+Breast cancer,0.25,cp,44,0.8703461179046085
+Breast cancer,0.25,uniform,45,0.6977301377737641
+Breast cancer,0.25,adk,45,0.5703923889812008
+Breast cancer,0.25,random,45,-0.08633220128946739
+Breast cancer,0.25,reverse,45,0.641517276075483
+Breast cancer,0.25,cp,45,0.6977301377737641
+Breast cancer,0.25,uniform,46,0.8042616810679445
+Breast cancer,0.25,adk,46,0.7923750730026382
+Breast cancer,0.25,random,46,0.8653108954612665
+Breast cancer,0.25,reverse,46,0.837036033933965
+Breast cancer,0.25,cp,46,0.7885290033257917
+Breast cancer,0.25,uniform,47,0.8842474535313449
+Breast cancer,0.25,adk,47,0.8549109678044354
+Breast cancer,0.25,random,47,0.5244719916302527
+Breast cancer,0.25,reverse,47,0.8283044532193262
+Breast cancer,0.25,cp,47,0.8543616883611848
+Breast cancer,0.25,uniform,48,0.8048969196669362
+Breast cancer,0.25,adk,48,0.8102733076787769
+Breast cancer,0.25,random,48,0.3579544121215713
+Breast cancer,0.25,reverse,48,0.778270494508055
+Breast cancer,0.25,cp,48,0.8048969196669362
+Breast cancer,0.25,uniform,49,0.8424224346543623
+Breast cancer,0.25,adk,49,0.8038561774884128
+Breast cancer,0.25,random,49,0.757705940445828
+Breast cancer,0.25,reverse,49,0.7959150074391735
+Breast cancer,0.25,cp,49,0.801574013487893
+Breast cancer,0.25,uniform,50,0.7777447642536051
+Breast cancer,0.25,adk,50,0.7674329403213346
+Breast cancer,0.25,random,50,0.8116067789778374
+Breast cancer,0.25,reverse,50,0.7648384810697038
+Breast cancer,0.25,cp,50,0.8217029562685118
+Breast cancer,0.25,uniform,51,0.8245784609021992
+Breast cancer,0.25,adk,51,0.7891802580763196
+Breast cancer,0.25,random,51,0.5221582076875303
+Breast cancer,0.25,reverse,51,0.7923359589100168
+Breast cancer,0.25,cp,51,0.8032727966033106
+Breast cancer,0.25,uniform,52,0.8460059453119401
+Breast cancer,0.25,adk,52,0.842461191345153
+Breast cancer,0.25,random,52,0.8659355865435806
+Breast cancer,0.25,reverse,52,0.8074874490028805
+Breast cancer,0.25,cp,52,0.8555893359246712
+Breast cancer,0.25,uniform,53,0.7871641665749064
+Breast cancer,0.25,adk,53,0.825461710462952
+Breast cancer,0.25,random,53,0.5104466396336107
+Breast cancer,0.25,reverse,53,0.8013427868756484
+Breast cancer,0.25,cp,53,0.8223405342585248
+Breast cancer,0.25,uniform,54,0.7809088654309451
+Breast cancer,0.25,adk,54,0.8296350825037251
+Breast cancer,0.25,random,54,0.5122387529172262
+Breast cancer,0.25,reverse,54,0.7724731446251142
+Breast cancer,0.25,cp,54,0.8244056553909458
+Breast cancer,0.25,uniform,55,0.6563440276182835
+Breast cancer,0.25,adk,55,0.6737657495425923
+Breast cancer,0.25,random,55,0.42815158293626554
+Breast cancer,0.25,reverse,55,0.7255380077136164
+Breast cancer,0.25,cp,55,0.7579139029707842
+Breast cancer,0.25,uniform,56,0.7766436763703343
+Breast cancer,0.25,adk,56,0.7769855438945631
+Breast cancer,0.25,random,56,0.5392905700437822
+Breast cancer,0.25,reverse,56,0.7177228014559913
+Breast cancer,0.25,cp,56,0.7641656514643216
+Auto MPG,0.05,uniform,42,0.8429408655309418
+Auto MPG,0.05,adk,42,0.8317799015194351
+Auto MPG,0.05,random,42,0.829723081704905
+Auto MPG,0.05,reverse,42,0.8256884227527317
+Auto MPG,0.05,cp,42,0.8429408655309418
+Auto MPG,0.05,uniform,43,0.8031478453363482
+Auto MPG,0.05,adk,43,0.8366971705356366
+Auto MPG,0.05,random,43,0.7743923170497704
+Auto MPG,0.05,reverse,43,0.7886628957491019
+Auto MPG,0.05,cp,43,0.8031478453363482
+Auto MPG,0.05,uniform,44,0.837619686235541
+Auto MPG,0.05,adk,44,0.8372101369622215
+Auto MPG,0.05,random,44,0.8514136147793637
+Auto MPG,0.05,reverse,44,0.8375731780367759
+Auto MPG,0.05,cp,44,0.837619686235541
+Auto MPG,0.05,uniform,45,0.8203151879103545
+Auto MPG,0.05,adk,45,0.8121639881256718
+Auto MPG,0.05,random,45,0.8317567087297927
+Auto MPG,0.05,reverse,45,0.8313351017432108
+Auto MPG,0.05,cp,45,0.8203151879103545
+Auto MPG,0.05,uniform,46,0.8265000340236619
+Auto MPG,0.05,adk,46,0.8254984046454585
+Auto MPG,0.05,random,46,0.8307122732082319
+Auto MPG,0.05,reverse,46,0.8192755230622193
+Auto MPG,0.05,cp,46,0.8265000340236619
+Auto MPG,0.05,uniform,47,0.8423368393584075
+Auto MPG,0.05,adk,47,0.850264559407053
+Auto MPG,0.05,random,47,0.8199474929986692
+Auto MPG,0.05,reverse,47,0.8317200662237088
+Auto MPG,0.05,cp,47,0.8423368393584075
+Auto MPG,0.05,uniform,48,0.7962050947733885
+Auto MPG,0.05,adk,48,0.8036280704438459
+Auto MPG,0.05,random,48,0.8073226968245945
+Auto MPG,0.05,reverse,48,0.7997145621757058
+Auto MPG,0.05,cp,48,0.7962050947733885
+Auto MPG,0.05,uniform,49,0.8337125828604917
+Auto MPG,0.05,adk,49,0.8488087343864757
+Auto MPG,0.05,random,49,0.8472371357652299
+Auto MPG,0.05,reverse,49,0.8286056624433829
+Auto MPG,0.05,cp,49,0.7341929690808466
+Auto MPG,0.05,uniform,50,0.8223766363449413
+Auto MPG,0.05,adk,50,0.8086761609494459
+Auto MPG,0.05,random,50,0.8138366520809754
+Auto MPG,0.05,reverse,50,0.8198774673826008
+Auto MPG,0.05,cp,50,0.8223766363449413
+Auto MPG,0.05,uniform,51,0.8541715070140856
+Auto MPG,0.05,adk,51,0.862747934046642
+Auto MPG,0.05,random,51,0.8611065801180993
+Auto MPG,0.05,reverse,51,0.8099552109842659
+Auto MPG,0.05,cp,51,0.8541715070140856
+Auto MPG,0.05,uniform,52,0.7955595212582898
+Auto MPG,0.05,adk,52,0.7820969618461339
+Auto MPG,0.05,random,52,0.7867668544297648
+Auto MPG,0.05,reverse,52,0.8133650079077481
+Auto MPG,0.05,cp,52,0.7955595212582898
+Auto MPG,0.05,uniform,53,0.8297554585636299
+Auto MPG,0.05,adk,53,0.7514426875820766
+Auto MPG,0.05,random,53,0.8242699467714253
+Auto MPG,0.05,reverse,53,0.8004114912957551
+Auto MPG,0.05,cp,53,0.8297554585636299
+Auto MPG,0.05,uniform,54,0.8479116705083508
+Auto MPG,0.05,adk,54,0.8397972293773541
+Auto MPG,0.05,random,54,0.8437854016575403
+Auto MPG,0.05,reverse,54,0.8551828076402774
+Auto MPG,0.05,cp,54,0.8479116705083508
+Auto MPG,0.05,uniform,55,0.8687781510120718
+Auto MPG,0.05,adk,55,0.8694009639192867
+Auto MPG,0.05,random,55,0.8578600889949157
+Auto MPG,0.05,reverse,55,0.8451906106004868
+Auto MPG,0.05,cp,55,0.8687781510120718
+Auto MPG,0.05,uniform,56,0.8079735487189134
+Auto MPG,0.05,adk,56,0.8021192293541021
+Auto MPG,0.05,random,56,0.7675820458836926
+Auto MPG,0.05,reverse,56,0.8115578280908977
+Auto MPG,0.05,cp,56,0.8079735487189134
+Auto MPG,0.1,uniform,42,0.8376069923110523
+Auto MPG,0.1,adk,42,0.8185306986053673
+Auto MPG,0.1,random,42,0.8428377838279488
+Auto MPG,0.1,reverse,42,0.8181663465785584
+Auto MPG,0.1,cp,42,0.8376069923110523
+Auto MPG,0.1,uniform,43,0.8322706896533076
+Auto MPG,0.1,adk,43,0.8117379674262161
+Auto MPG,0.1,random,43,0.7013255181278779
+Auto MPG,0.1,reverse,43,0.7076720395415879
+Auto MPG,0.1,cp,43,0.8322706896533076
+Auto MPG,0.1,uniform,44,0.8341996879732883
+Auto MPG,0.1,adk,44,0.8492773776967395
+Auto MPG,0.1,random,44,0.8388449471201116
+Auto MPG,0.1,reverse,44,0.8039948269650533
+Auto MPG,0.1,cp,44,0.8341996879732883
+Auto MPG,0.1,uniform,45,0.8165552607312156
+Auto MPG,0.1,adk,45,0.8168675601144431
+Auto MPG,0.1,random,45,0.8382537834350613
+Auto MPG,0.1,reverse,45,0.8108262826604242
+Auto MPG,0.1,cp,45,0.8165552607312156
+Auto MPG,0.1,uniform,46,0.8065878704699976
+Auto MPG,0.1,adk,46,0.7937400988584551
+Auto MPG,0.1,random,46,0.8199391692423255
+Auto MPG,0.1,reverse,46,0.782162979427992
+Auto MPG,0.1,cp,46,0.8065878704699976
+Auto MPG,0.1,uniform,47,0.8470259462565582
+Auto MPG,0.1,adk,47,0.8350830664731783
+Auto MPG,0.1,random,47,0.8432417874280682
+Auto MPG,0.1,reverse,47,0.8290582041864465
+Auto MPG,0.1,cp,47,0.8470259462565582
+Auto MPG,0.1,uniform,48,0.7813456046774248
+Auto MPG,0.1,adk,48,0.7950762579672166
+Auto MPG,0.1,random,48,0.7785698632191442
+Auto MPG,0.1,reverse,48,0.7695913557602261
+Auto MPG,0.1,cp,48,0.7813456046774248
+Auto MPG,0.1,uniform,49,0.8231340629039342
+Auto MPG,0.1,adk,49,0.8278882899817508
+Auto MPG,0.1,random,49,0.8342965603853526
+Auto MPG,0.1,reverse,49,0.7636642559448995
+Auto MPG,0.1,cp,49,0.7555733389698365
+Auto MPG,0.1,uniform,50,0.8309122928060417
+Auto MPG,0.1,adk,50,0.7549299376890682
+Auto MPG,0.1,random,50,0.7563282545565446
+Auto MPG,0.1,reverse,50,0.8066319189656783
+Auto MPG,0.1,cp,50,0.8309122928060417
+Auto MPG,0.1,uniform,51,0.848944586268858
+Auto MPG,0.1,adk,51,0.8332391875461189
+Auto MPG,0.1,random,51,0.8527304239406996
+Auto MPG,0.1,reverse,51,0.7851773795726048
+Auto MPG,0.1,cp,51,0.848944586268858
+Auto MPG,0.1,uniform,52,0.8229990027270108
+Auto MPG,0.1,adk,52,0.7930394633372796
+Auto MPG,0.1,random,52,0.7826961694872151
+Auto MPG,0.1,reverse,52,0.6808348781970566
+Auto MPG,0.1,cp,52,0.8229990027270108
+Auto MPG,0.1,uniform,53,0.8143302139226704
+Auto MPG,0.1,adk,53,0.7810256240111978
+Auto MPG,0.1,random,53,0.8020997209714091
+Auto MPG,0.1,reverse,53,0.7420441645543441
+Auto MPG,0.1,cp,53,0.8143302139226704
+Auto MPG,0.1,uniform,54,0.8051005412902515
+Auto MPG,0.1,adk,54,0.8339153227226067
+Auto MPG,0.1,random,54,0.797193673452128
+Auto MPG,0.1,reverse,54,0.759265786817868
+Auto MPG,0.1,cp,54,0.8051005412902515
+Auto MPG,0.1,uniform,55,0.8591586327701437
+Auto MPG,0.1,adk,55,0.8571178029848593
+Auto MPG,0.1,random,55,0.8666273300857594
+Auto MPG,0.1,reverse,55,0.8459199384174444
+Auto MPG,0.1,cp,55,0.8591586327701437
+Auto MPG,0.1,uniform,56,0.7979146223673309
+Auto MPG,0.1,adk,56,0.8111566541367853
+Auto MPG,0.1,random,56,0.7503642976229143
+Auto MPG,0.1,reverse,56,0.7846212017795297
+Auto MPG,0.1,cp,56,0.7979146223673309
+Auto MPG,0.25,uniform,42,0.8026128911557036
+Auto MPG,0.25,adk,42,0.6989187588038641
+Auto MPG,0.25,random,42,0.6525527664237073
+Auto MPG,0.25,reverse,42,0.21494904453467356
+Auto MPG,0.25,cp,42,0.8026128911557036
+Auto MPG,0.25,uniform,43,0.7552386671628015
+Auto MPG,0.25,adk,43,0.6520555752717104
+Auto MPG,0.25,random,43,-0.637821463287187
+Auto MPG,0.25,reverse,43,-0.30089014617080156
+Auto MPG,0.25,cp,43,0.7552386671628015
+Auto MPG,0.25,uniform,44,0.8031308720135117
+Auto MPG,0.25,adk,44,0.7045859188562971
+Auto MPG,0.25,random,44,0.6923497914244263
+Auto MPG,0.25,reverse,44,0.1331727177156279
+Auto MPG,0.25,cp,44,0.8031308720135117
+Auto MPG,0.25,uniform,45,0.7917759044992748
+Auto MPG,0.25,adk,45,0.7337028419565005
+Auto MPG,0.25,random,45,0.7641554186725338
+Auto MPG,0.25,reverse,45,0.7740443923700306
+Auto MPG,0.25,cp,45,0.7917759044992748
+Auto MPG,0.25,uniform,46,0.7673203177625803
+Auto MPG,0.25,adk,46,0.6984631353000037
+Auto MPG,0.25,random,46,0.7746515464601079
+Auto MPG,0.25,reverse,46,-0.03330742725459812
+Auto MPG,0.25,cp,46,0.7673203177625803
+Auto MPG,0.25,uniform,47,0.7637981414686222
+Auto MPG,0.25,adk,47,0.7199982730571866
+Auto MPG,0.25,random,47,0.768023056767353
+Auto MPG,0.25,reverse,47,0.805140769162584
+Auto MPG,0.25,cp,47,0.7637981414686222
+Auto MPG,0.25,uniform,48,0.7489030618781682
+Auto MPG,0.25,adk,48,0.6736799804675577
+Auto MPG,0.25,random,48,0.6588743478897494
+Auto MPG,0.25,reverse,48,-0.07453766242851367
+Auto MPG,0.25,cp,48,0.7489030618781682
+Auto MPG,0.25,uniform,49,0.8108892141260123
+Auto MPG,0.25,adk,49,0.6819363953884366
+Auto MPG,0.25,random,49,0.7803376639403301
+Auto MPG,0.25,reverse,49,0.028137395245930952
+Auto MPG,0.25,cp,49,0.6554661642965367
+Auto MPG,0.25,uniform,50,0.6883236092861034
+Auto MPG,0.25,adk,50,0.6512684792920355
+Auto MPG,0.25,random,50,0.6877904233218297
+Auto MPG,0.25,reverse,50,0.7818971906062256
+Auto MPG,0.25,cp,50,0.6883236092861034
+Auto MPG,0.25,uniform,51,0.7967932421384349
+Auto MPG,0.25,adk,51,0.7612927691375677
+Auto MPG,0.25,random,51,0.8085091817460132
+Auto MPG,0.25,reverse,51,-0.5670004680842813
+Auto MPG,0.25,cp,51,0.7967932421384349
+Auto MPG,0.25,uniform,52,0.7121925661817343
+Auto MPG,0.25,adk,52,0.6726930179668753
+Auto MPG,0.25,random,52,0.6328234457718517
+Auto MPG,0.25,reverse,52,-0.19876970828572693
+Auto MPG,0.25,cp,52,0.7121925661817343
+Auto MPG,0.25,uniform,53,0.750282129235027
+Auto MPG,0.25,adk,53,0.7126969574200628
+Auto MPG,0.25,random,53,0.7989522465815101
+Auto MPG,0.25,reverse,53,0.010351178615904622
+Auto MPG,0.25,cp,53,0.750282129235027
+Auto MPG,0.25,uniform,54,0.7978041531154276
+Auto MPG,0.25,adk,54,0.6682478107490321
+Auto MPG,0.25,random,54,0.8186789404430668
+Auto MPG,0.25,reverse,54,-0.47655022683114745
+Auto MPG,0.25,cp,54,0.7978041531154276
+Auto MPG,0.25,uniform,55,0.7943581877641958
+Auto MPG,0.25,adk,55,0.7030986529376957
+Auto MPG,0.25,random,55,0.7126425342035476
+Auto MPG,0.25,reverse,55,0.8114557760850929
+Auto MPG,0.25,cp,55,0.7943581877641958
+Auto MPG,0.25,uniform,56,0.7710127645026797
+Auto MPG,0.25,adk,56,0.6675458218197707
+Auto MPG,0.25,random,56,0.01236229424856139
+Auto MPG,0.25,reverse,56,0.7521058978486265
+Auto MPG,0.25,cp,56,0.7710127645026797
+Artificial (paper),0.05,uniform,42,0.43664999974808194
+Artificial (paper),0.05,adk,42,0.39894277930715716
+Artificial (paper),0.05,random,42,0.41112622191189574
+Artificial (paper),0.05,reverse,42,0.41112622191189574
+Artificial (paper),0.05,cp,42,0.39695934966548707
+Artificial (paper),0.05,uniform,43,0.39426386231857735
+Artificial (paper),0.05,adk,43,0.37648851335904776
+Artificial (paper),0.05,random,43,0.3759863917328602
+Artificial (paper),0.05,reverse,43,0.3534875006741405
+Artificial (paper),0.05,cp,43,0.38481224141253223
+Artificial (paper),0.05,uniform,44,0.3791455934841089
+Artificial (paper),0.05,adk,44,0.39421407253726914
+Artificial (paper),0.05,random,44,0.358663551379115
+Artificial (paper),0.05,reverse,44,0.36515365320614923
+Artificial (paper),0.05,cp,44,0.3960384628286997
+Artificial (paper),0.05,uniform,45,0.42845536717939614
+Artificial (paper),0.05,adk,45,0.4402800369139833
+Artificial (paper),0.05,random,45,0.4402800369139833
+Artificial (paper),0.05,reverse,45,0.42388318740914743
+Artificial (paper),0.05,cp,45,0.4315379343123624
+Artificial (paper),0.05,uniform,46,0.3351548256260636
+Artificial (paper),0.05,adk,46,0.3627730274850094
+Artificial (paper),0.05,random,46,0.3369632328467673
+Artificial (paper),0.05,reverse,46,0.3671606377889809
+Artificial (paper),0.05,cp,46,0.34565903447417123
+Artificial (paper),0.05,uniform,47,0.3686366215460889
+Artificial (paper),0.05,adk,47,0.3891277345235262
+Artificial (paper),0.05,random,47,0.37067096523873977
+Artificial (paper),0.05,reverse,47,0.3784554232808661
+Artificial (paper),0.05,cp,47,0.39321835798814553
+Artificial (paper),0.05,uniform,48,0.3619279032545121
+Artificial (paper),0.05,adk,48,0.37365802692401884
+Artificial (paper),0.05,random,48,0.36170144164561335
+Artificial (paper),0.05,reverse,48,0.35322549599400843
+Artificial (paper),0.05,cp,48,0.35049999355743755
+Artificial (paper),0.05,uniform,49,0.4131917353590854
+Artificial (paper),0.05,adk,49,0.42572477968496203
+Artificial (paper),0.05,random,49,0.3559351434328929
+Artificial (paper),0.05,reverse,49,0.3698480183506514
+Artificial (paper),0.05,cp,49,0.43275751841914356
+Artificial (paper),0.05,uniform,50,0.3967810780858173
+Artificial (paper),0.05,adk,50,0.3428549773954125
+Artificial (paper),0.05,random,50,0.37386882577907077
+Artificial (paper),0.05,reverse,50,0.3916774940475083
+Artificial (paper),0.05,cp,50,0.3614591832612327
+Artificial (paper),0.05,uniform,51,0.35213759309108816
+Artificial (paper),0.05,adk,51,0.3923441065234765
+Artificial (paper),0.05,random,51,0.3834215114922831
+Artificial (paper),0.05,reverse,51,0.4029804930802501
+Artificial (paper),0.05,cp,51,0.40494370803612756
+Artificial (paper),0.05,uniform,52,0.3567766701254539
+Artificial (paper),0.05,adk,52,0.336643847772375
+Artificial (paper),0.05,random,52,0.3502012976875256
+Artificial (paper),0.05,reverse,52,0.391431771926561
+Artificial (paper),0.05,cp,52,0.3467678072293543
+Artificial (paper),0.05,uniform,53,0.37738157295795804
+Artificial (paper),0.05,adk,53,0.37652138117740963
+Artificial (paper),0.05,random,53,0.4008166927732717
+Artificial (paper),0.05,reverse,53,0.42224421625809505
+Artificial (paper),0.05,cp,53,0.39306458691384316
+Artificial (paper),0.05,uniform,54,0.3333045120202853
+Artificial (paper),0.05,adk,54,0.3967780417618554
+Artificial (paper),0.05,random,54,0.3623802992856887
+Artificial (paper),0.05,reverse,54,0.31865362248788753
+Artificial (paper),0.05,cp,54,0.3709998210793425
+Artificial (paper),0.05,uniform,55,0.3795071907419917
+Artificial (paper),0.05,adk,55,0.39278565198907156
+Artificial (paper),0.05,random,55,0.3899946719806734
+Artificial (paper),0.05,reverse,55,0.3786403103230177
+Artificial (paper),0.05,cp,55,0.39943274697614073
+Artificial (paper),0.05,uniform,56,0.37111867521638064
+Artificial (paper),0.05,adk,56,0.38979817967845687
+Artificial (paper),0.05,random,56,0.3933602461624365
+Artificial (paper),0.05,reverse,56,0.39177286613929785
+Artificial (paper),0.05,cp,56,0.4089513675455728
+Artificial (paper),0.1,uniform,42,0.3714704741112712
+Artificial (paper),0.1,adk,42,0.38116368992775207
+Artificial (paper),0.1,random,42,0.32993256746347566
+Artificial (paper),0.1,reverse,42,0.32993256746347566
+Artificial (paper),0.1,cp,42,0.3775927564244935
+Artificial (paper),0.1,uniform,43,0.35140197088316805
+Artificial (paper),0.1,adk,43,0.3611333188322414
+Artificial (paper),0.1,random,43,0.3791016662373934
+Artificial (paper),0.1,reverse,43,0.3175994660581961
+Artificial (paper),0.1,cp,43,0.3832211369980306
+Artificial (paper),0.1,uniform,44,0.40625144868613516
+Artificial (paper),0.1,adk,44,0.37683447067310183
+Artificial (paper),0.1,random,44,0.3013777020139461
+Artificial (paper),0.1,reverse,44,0.4012381529228959
+Artificial (paper),0.1,cp,44,0.36068185218284343
+Artificial (paper),0.1,uniform,45,0.4158595189080603
+Artificial (paper),0.1,adk,45,0.4568367260153101
+Artificial (paper),0.1,random,45,0.4568367260153101
+Artificial (paper),0.1,reverse,45,0.3422337642998935
+Artificial (paper),0.1,cp,45,0.4081042830049285
+Artificial (paper),0.1,uniform,46,0.33230117907006596
+Artificial (paper),0.1,adk,46,0.35699879717981753
+Artificial (paper),0.1,random,46,0.3442349989895558
+Artificial (paper),0.1,reverse,46,0.2510678065789085
+Artificial (paper),0.1,cp,46,0.3712575338717149
+Artificial (paper),0.1,uniform,47,0.3860298631423976
+Artificial (paper),0.1,adk,47,0.35464381203056405
+Artificial (paper),0.1,random,47,0.3995264864636131
+Artificial (paper),0.1,reverse,47,0.32198762081092
+Artificial (paper),0.1,cp,47,0.34774307979598185
+Artificial (paper),0.1,uniform,48,0.3920712291207099
+Artificial (paper),0.1,adk,48,0.3734723026607609
+Artificial (paper),0.1,random,48,0.2982845567079292
+Artificial (paper),0.1,reverse,48,0.2929789814428604
+Artificial (paper),0.1,cp,48,0.3798878649598264
+Artificial (paper),0.1,uniform,49,0.38440479018527984
+Artificial (paper),0.1,adk,49,0.4060908518428986
+Artificial (paper),0.1,random,49,0.35328674217142475
+Artificial (paper),0.1,reverse,49,0.3347853485399259
+Artificial (paper),0.1,cp,49,0.40448396133148745
+Artificial (paper),0.1,uniform,50,0.3657508900953892
+Artificial (paper),0.1,adk,50,0.34246475459209147
+Artificial (paper),0.1,random,50,0.3930972959996609
+Artificial (paper),0.1,reverse,50,0.34855203603590146
+Artificial (paper),0.1,cp,50,0.3347409933225829
+Artificial (paper),0.1,uniform,51,0.3539484471730908
+Artificial (paper),0.1,adk,51,0.38122286906657543
+Artificial (paper),0.1,random,51,0.399847782793329
+Artificial (paper),0.1,reverse,51,0.24712381444997833
+Artificial (paper),0.1,cp,51,0.38693404939207054
+Artificial (paper),0.1,uniform,52,0.31089098093266265
+Artificial (paper),0.1,adk,52,0.36809052614834015
+Artificial (paper),0.1,random,52,0.2600017935334268
+Artificial (paper),0.1,reverse,52,0.33955852877642057
+Artificial (paper),0.1,cp,52,0.378530910359427
+Artificial (paper),0.1,uniform,53,0.3389582476333254
+Artificial (paper),0.1,adk,53,0.32660020377155985
+Artificial (paper),0.1,random,53,0.3505361240255921
+Artificial (paper),0.1,reverse,53,0.3227713213359128
+Artificial (paper),0.1,cp,53,0.3215736035202752
+Artificial (paper),0.1,uniform,54,0.3416134430195764
+Artificial (paper),0.1,adk,54,0.3654665783886223
+Artificial (paper),0.1,random,54,0.38834135492368116
+Artificial (paper),0.1,reverse,54,0.30061084755189094
+Artificial (paper),0.1,cp,54,0.34853335892996484
+Artificial (paper),0.1,uniform,55,0.3999576966872682
+Artificial (paper),0.1,adk,55,0.38589102948340204
+Artificial (paper),0.1,random,55,0.35992156873024683
+Artificial (paper),0.1,reverse,55,0.3903302774277184
+Artificial (paper),0.1,cp,55,0.3816221256058746
+Artificial (paper),0.1,uniform,56,0.4153279145968999
+Artificial (paper),0.1,adk,56,0.41236640240941036
+Artificial (paper),0.1,random,56,0.390249760527846
+Artificial (paper),0.1,reverse,56,0.40866532345736006
+Artificial (paper),0.1,cp,56,0.4668622487385613
+Artificial (paper),0.25,uniform,42,0.3112581049606873
+Artificial (paper),0.25,adk,42,0.31881330471047786
+Artificial (paper),0.25,random,42,0.10743718052173057
+Artificial (paper),0.25,reverse,42,0.10743718052173057
+Artificial (paper),0.25,cp,42,0.3617294459617658
+Artificial (paper),0.25,uniform,43,0.31462292681519366
+Artificial (paper),0.25,adk,43,0.3289746733731832
+Artificial (paper),0.25,random,43,0.3901657433217225
+Artificial (paper),0.25,reverse,43,0.19157506512830702
+Artificial (paper),0.25,cp,43,0.3728320732900039
+Artificial (paper),0.25,uniform,44,0.35556167745820344
+Artificial (paper),0.25,adk,44,0.3030827463811814
+Artificial (paper),0.25,random,44,-0.4066907236820385
+Artificial (paper),0.25,reverse,44,0.07834332696031232
+Artificial (paper),0.25,cp,44,0.273249253817614
+Artificial (paper),0.25,uniform,45,0.3782181424863894
+Artificial (paper),0.25,adk,45,0.31962115279998804
+Artificial (paper),0.25,random,45,0.31962115279998804
+Artificial (paper),0.25,reverse,45,0.0871403186304256
+Artificial (paper),0.25,cp,45,0.3561725110618156
+Artificial (paper),0.25,uniform,46,0.29621818184419657
+Artificial (paper),0.25,adk,46,0.32836786677276664
+Artificial (paper),0.25,random,46,0.26776946733810714
+Artificial (paper),0.25,reverse,46,0.14782699860767456
+Artificial (paper),0.25,cp,46,0.3595429855601754
+Artificial (paper),0.25,uniform,47,0.2982225911833095
+Artificial (paper),0.25,adk,47,0.33026624576163843
+Artificial (paper),0.25,random,47,0.2958267545667449
+Artificial (paper),0.25,reverse,47,0.08741840220798036
+Artificial (paper),0.25,cp,47,0.36479479804496395
+Artificial (paper),0.25,uniform,48,0.2733924278019938
+Artificial (paper),0.25,adk,48,0.34715897256752304
+Artificial (paper),0.25,random,48,0.14023955724680703
+Artificial (paper),0.25,reverse,48,0.1197646755859263
+Artificial (paper),0.25,cp,48,0.33774548756236533
+Artificial (paper),0.25,uniform,49,0.37240620103640376
+Artificial (paper),0.25,adk,49,0.36068804071382277
+Artificial (paper),0.25,random,49,0.18301897538405743
+Artificial (paper),0.25,reverse,49,0.17243290300622782
+Artificial (paper),0.25,cp,49,0.3833230263761269
+Artificial (paper),0.25,uniform,50,0.3279335875814233
+Artificial (paper),0.25,adk,50,0.37174234172978604
+Artificial (paper),0.25,random,50,0.3391087344739927
+Artificial (paper),0.25,reverse,50,0.2749445554956046
+Artificial (paper),0.25,cp,50,0.34544193364966447
+Artificial (paper),0.25,uniform,51,0.2532786916862717
+Artificial (paper),0.25,adk,51,0.28281095515908106
+Artificial (paper),0.25,random,51,0.312559386503362
+Artificial (paper),0.25,reverse,51,0.20712597210667172
+Artificial (paper),0.25,cp,51,0.36268454661619554
+Artificial (paper),0.25,uniform,52,0.21866408539545434
+Artificial (paper),0.25,adk,52,0.2889223307773865
+Artificial (paper),0.25,random,52,-0.28563158495160246
+Artificial (paper),0.25,reverse,52,0.08784946127274418
+Artificial (paper),0.25,cp,52,0.2682255197929052
+Artificial (paper),0.25,uniform,53,0.3262418816558018
+Artificial (paper),0.25,adk,53,0.3230188643831058
+Artificial (paper),0.25,random,53,0.32039270039940737
+Artificial (paper),0.25,reverse,53,0.36140040609149593
+Artificial (paper),0.25,cp,53,0.2729625978335736
+Artificial (paper),0.25,uniform,54,0.27018926469524096
+Artificial (paper),0.25,adk,54,0.2465931254060575
+Artificial (paper),0.25,random,54,0.2360600423039022
+Artificial (paper),0.25,reverse,54,0.21879015443259797
+Artificial (paper),0.25,cp,54,0.279020775612869
+Artificial (paper),0.25,uniform,55,0.3101287494724442
+Artificial (paper),0.25,adk,55,0.3337203511560909
+Artificial (paper),0.25,random,55,-0.0027387150358710866
+Artificial (paper),0.25,reverse,55,0.2066569719511443
+Artificial (paper),0.25,cp,55,0.33692986838002914
+Artificial (paper),0.25,uniform,56,0.32512601727207957
+Artificial (paper),0.25,adk,56,0.40711679177153104
+Artificial (paper),0.25,random,56,0.279144208941679
+Artificial (paper),0.25,reverse,56,0.21523820924960202
+Artificial (paper),0.25,cp,56,0.3844850395700051
+Diabetes,0.05,uniform,42,0.315695123666319
+Diabetes,0.05,adk,42,0.339106743817415
+Diabetes,0.05,random,42,0.33879893690286933
+Diabetes,0.05,reverse,42,0.3430712276084038
+Diabetes,0.05,cp,42,0.30919547028299665
+Diabetes,0.05,uniform,43,0.13013861301877416
+Diabetes,0.05,adk,43,0.19298922400632224
+Diabetes,0.05,random,43,0.14521194628874623
+Diabetes,0.05,reverse,43,0.11672240536559764
+Diabetes,0.05,cp,43,0.15465887395331313
+Diabetes,0.05,uniform,44,0.19982560129965599
+Diabetes,0.05,adk,44,0.2021225237521339
+Diabetes,0.05,random,44,0.21553514168078602
+Diabetes,0.05,reverse,44,0.1681877797257485
+Diabetes,0.05,cp,44,0.19920343829331777
+Diabetes,0.05,uniform,45,0.21312455952135723
+Diabetes,0.05,adk,45,0.22605782829210996
+Diabetes,0.05,random,45,0.22365644066053847
+Diabetes,0.05,reverse,45,0.21281406589380913
+Diabetes,0.05,cp,45,0.19114523560850016
+Diabetes,0.05,uniform,46,0.20408150568146421
+Diabetes,0.05,adk,46,0.19651317862729767
+Diabetes,0.05,random,46,0.20964641143969953
+Diabetes,0.05,reverse,46,0.18523365026758343
+Diabetes,0.05,cp,46,0.17826969715301755
+Diabetes,0.05,uniform,47,0.18328549220811763
+Diabetes,0.05,adk,47,0.22255804680897262
+Diabetes,0.05,random,47,0.2244176053391831
+Diabetes,0.05,reverse,47,0.2331779457348352
+Diabetes,0.05,cp,47,0.23780396120727243
+Diabetes,0.05,uniform,48,0.1145031384454227
+Diabetes,0.05,adk,48,0.11710390391267667
+Diabetes,0.05,random,48,0.13966082429806026
+Diabetes,0.05,reverse,48,0.10881942760639629
+Diabetes,0.05,cp,48,0.1585306921449291
+Diabetes,0.05,uniform,49,0.23730832594583562
+Diabetes,0.05,adk,49,0.1920334147867897
+Diabetes,0.05,random,49,0.22176144222195038
+Diabetes,0.05,reverse,49,0.21643548919095146
+Diabetes,0.05,cp,49,0.15307288241858796
+Diabetes,0.05,uniform,50,0.11162047607561332
+Diabetes,0.05,adk,50,0.11111660758749053
+Diabetes,0.05,random,50,0.13289407653289997
+Diabetes,0.05,reverse,50,0.1435757562984643
+Diabetes,0.05,cp,50,0.12745341873274119
+Diabetes,0.05,uniform,51,0.1720274957867689
+Diabetes,0.05,adk,51,0.20388881023168626
+Diabetes,0.05,random,51,0.13846555313260067
+Diabetes,0.05,reverse,51,0.15932812552070452
+Diabetes,0.05,cp,51,0.21311329828007952
+Diabetes,0.05,uniform,52,0.13605252700834713
+Diabetes,0.05,adk,52,0.08516977015461258
+Diabetes,0.05,random,52,0.10209296950633995
+Diabetes,0.05,reverse,52,0.14078286170996046
+Diabetes,0.05,cp,52,0.09494970576639727
+Diabetes,0.05,uniform,53,0.2692179249083062
+Diabetes,0.05,adk,53,0.26945311637976244
+Diabetes,0.05,random,53,0.2406006579959844
+Diabetes,0.05,reverse,53,0.28236295785097043
+Diabetes,0.05,cp,53,0.22618948473111022
+Diabetes,0.05,uniform,54,0.1897995950508531
+Diabetes,0.05,adk,54,0.17434692402913432
+Diabetes,0.05,random,54,0.1377672994676119
+Diabetes,0.05,reverse,54,0.18146858742096073
+Diabetes,0.05,cp,54,0.1337769547337142
+Diabetes,0.05,uniform,55,0.24882107071444226
+Diabetes,0.05,adk,55,0.23646037533332354
+Diabetes,0.05,random,55,0.2266195476810764
+Diabetes,0.05,reverse,55,0.21484021490442484
+Diabetes,0.05,cp,55,0.2509055105670054
+Diabetes,0.05,uniform,56,0.2806969748565078
+Diabetes,0.05,adk,56,0.3166210634060057
+Diabetes,0.05,random,56,0.30266546710749886
+Diabetes,0.05,reverse,56,0.3311919925087522
+Diabetes,0.05,cp,56,0.3345389925118064
+Diabetes,0.1,uniform,42,0.3502702859547242
+Diabetes,0.1,adk,42,0.3571483212325408
+Diabetes,0.1,random,42,0.33381447490385663
+Diabetes,0.1,reverse,42,0.2968073343264579
+Diabetes,0.1,cp,42,0.3538064979763337
+Diabetes,0.1,uniform,43,0.16829975808838993
+Diabetes,0.1,adk,43,0.13627512314341017
+Diabetes,0.1,random,43,0.15174877544138476
+Diabetes,0.1,reverse,43,0.20799177539679936
+Diabetes,0.1,cp,43,0.09862252501324253
+Diabetes,0.1,uniform,44,0.15610154926188735
+Diabetes,0.1,adk,44,0.15392943058822106
+Diabetes,0.1,random,44,0.16697139248000814
+Diabetes,0.1,reverse,44,0.14751415791957945
+Diabetes,0.1,cp,44,0.17575682786838664
+Diabetes,0.1,uniform,45,0.19238840349937258
+Diabetes,0.1,adk,45,0.20000753386841685
+Diabetes,0.1,random,45,0.2338782549338948
+Diabetes,0.1,reverse,45,0.19925247419156555
+Diabetes,0.1,cp,45,0.17823792791661075
+Diabetes,0.1,uniform,46,0.1850628095453989
+Diabetes,0.1,adk,46,0.21343169297620213
+Diabetes,0.1,random,46,0.19827071237471194
+Diabetes,0.1,reverse,46,0.1640708995198732
+Diabetes,0.1,cp,46,0.2433489234379096
+Diabetes,0.1,uniform,47,0.13646905578557056
+Diabetes,0.1,adk,47,0.1990350395865499
+Diabetes,0.1,random,47,0.17228540237683765
+Diabetes,0.1,reverse,47,0.15822438420399187
+Diabetes,0.1,cp,47,0.16071155988949426
+Diabetes,0.1,uniform,48,0.1414462745963484
+Diabetes,0.1,adk,48,0.1504467315689636
+Diabetes,0.1,random,48,0.1267551796755111
+Diabetes,0.1,reverse,48,0.1902789133546382
+Diabetes,0.1,cp,48,0.10405552610674029
+Diabetes,0.1,uniform,49,0.19141459950350947
+Diabetes,0.1,adk,49,0.20456604790792043
+Diabetes,0.1,random,49,0.14494348766589882
+Diabetes,0.1,reverse,49,0.14483061705861944
+Diabetes,0.1,cp,49,0.22369791374069548
+Diabetes,0.1,uniform,50,0.1183306340313448
+Diabetes,0.1,adk,50,0.11346637732197884
+Diabetes,0.1,random,50,0.12890274050173267
+Diabetes,0.1,reverse,50,0.2286905635213906
+Diabetes,0.1,cp,50,0.08647284314165793
+Diabetes,0.1,uniform,51,0.2681215433210038
+Diabetes,0.1,adk,51,0.20086599615169665
+Diabetes,0.1,random,51,0.14404282735676344
+Diabetes,0.1,reverse,51,0.14496349859818292
+Diabetes,0.1,cp,51,0.18820565352994068
+Diabetes,0.1,uniform,52,0.06042207665578936
+Diabetes,0.1,adk,52,0.10904006554314405
+Diabetes,0.1,random,52,0.0152383913562395
+Diabetes,0.1,reverse,52,0.06884845082217916
+Diabetes,0.1,cp,52,0.1236665826613621
+Diabetes,0.1,uniform,53,0.25060553927076634
+Diabetes,0.1,adk,53,0.270720981682424
+Diabetes,0.1,random,53,0.2250079997162796
+Diabetes,0.1,reverse,53,0.25891799959886674
+Diabetes,0.1,cp,53,0.2478282095348484
+Diabetes,0.1,uniform,54,0.16423792287146166
+Diabetes,0.1,adk,54,0.13884995442485892
+Diabetes,0.1,random,54,0.11740820973034072
+Diabetes,0.1,reverse,54,0.12353559961138716
+Diabetes,0.1,cp,54,0.2004240018921215
+Diabetes,0.1,uniform,55,0.2751158670798187
+Diabetes,0.1,adk,55,0.22634866906578444
+Diabetes,0.1,random,55,0.1719212993287762
+Diabetes,0.1,reverse,55,0.2559910418890611
+Diabetes,0.1,cp,55,0.24823302559747362
+Diabetes,0.1,uniform,56,0.2855075822638885
+Diabetes,0.1,adk,56,0.2882808321813426
+Diabetes,0.1,random,56,0.25425616588212663
+Diabetes,0.1,reverse,56,0.24516723361590564
+Diabetes,0.1,cp,56,0.2467936563356634
+Diabetes,0.25,uniform,42,0.304474545268941
+Diabetes,0.25,adk,42,0.2609079946932985
+Diabetes,0.25,random,42,0.20154589545976254
+Diabetes,0.25,reverse,42,0.27704103200092534
+Diabetes,0.25,cp,42,0.28603208511991984
+Diabetes,0.25,uniform,43,0.13256985878897065
+Diabetes,0.25,adk,43,0.17535183286359102
+Diabetes,0.25,random,43,0.0732940069568252
+Diabetes,0.25,reverse,43,0.165495012396764
+Diabetes,0.25,cp,43,0.09281517324699595
+Diabetes,0.25,uniform,44,0.15934928896228673
+Diabetes,0.25,adk,44,0.10774389811390761
+Diabetes,0.25,random,44,0.19464227515988886
+Diabetes,0.25,reverse,44,0.20315138432870217
+Diabetes,0.25,cp,44,0.08338953632638912
+Diabetes,0.25,uniform,45,0.21419649009518793
+Diabetes,0.25,adk,45,0.2378852505539374
+Diabetes,0.25,random,45,0.1261085106475407
+Diabetes,0.25,reverse,45,0.14766657746741607
+Diabetes,0.25,cp,45,0.16334988427611552
+Diabetes,0.25,uniform,46,0.10587198072233073
+Diabetes,0.25,adk,46,0.1794848574635487
+Diabetes,0.25,random,46,0.10328828805279866
+Diabetes,0.25,reverse,46,0.12105554996654777
+Diabetes,0.25,cp,46,0.16315522893395384
+Diabetes,0.25,uniform,47,0.20547935026713748
+Diabetes,0.25,adk,47,0.18547525878660187
+Diabetes,0.25,random,47,0.19798293814425938
+Diabetes,0.25,reverse,47,0.17095377271060463
+Diabetes,0.25,cp,47,0.11560824967551986
+Diabetes,0.25,uniform,48,0.12496611499335863
+Diabetes,0.25,adk,48,0.14891199438300162
+Diabetes,0.25,random,48,0.03871470989186676
+Diabetes,0.25,reverse,48,0.1131335781185786
+Diabetes,0.25,cp,48,-0.12046984179397469
+Diabetes,0.25,uniform,49,0.1644316524694699
+Diabetes,0.25,adk,49,0.15856049325907928
+Diabetes,0.25,random,49,0.18159438233980518
+Diabetes,0.25,reverse,49,0.21178985631016434
+Diabetes,0.25,cp,49,0.13957933006110912
+Diabetes,0.25,uniform,50,0.11273551690327177
+Diabetes,0.25,adk,50,0.11522648599205154
+Diabetes,0.25,random,50,0.11170854806896746
+Diabetes,0.25,reverse,50,0.09031641047797401
+Diabetes,0.25,cp,50,0.10793518498351529
+Diabetes,0.25,uniform,51,0.1850385243231326
+Diabetes,0.25,adk,51,0.23665119994713757
+Diabetes,0.25,random,51,0.23133256629661503
+Diabetes,0.25,reverse,51,0.22591258747330023
+Diabetes,0.25,cp,51,0.12538758325151933
+Diabetes,0.25,uniform,52,0.1588378893807466
+Diabetes,0.25,adk,52,0.02412991187246405
+Diabetes,0.25,random,52,0.08825539093550117
+Diabetes,0.25,reverse,52,0.06820482918671145
+Diabetes,0.25,cp,52,-0.017646692050177437
+Diabetes,0.25,uniform,53,0.24266965586503197
+Diabetes,0.25,adk,53,0.2505491497430008
+Diabetes,0.25,random,53,0.2752203482925215
+Diabetes,0.25,reverse,53,0.2180381606431605
+Diabetes,0.25,cp,53,0.1796025180865588
+Diabetes,0.25,uniform,54,0.15106125560427885
+Diabetes,0.25,adk,54,0.14943813143584672
+Diabetes,0.25,random,54,0.06398480782994864
+Diabetes,0.25,reverse,54,0.09064142724415525
+Diabetes,0.25,cp,54,0.13554711133458663
+Diabetes,0.25,uniform,55,0.21935846804793624
+Diabetes,0.25,adk,55,0.18991902310211628
+Diabetes,0.25,random,55,0.2617073275760068
+Diabetes,0.25,reverse,55,0.09986114214565267
+Diabetes,0.25,cp,55,0.1566991107380995
+Diabetes,0.25,uniform,56,0.2297305004086989
+Diabetes,0.25,adk,56,0.29496597119791834
+Diabetes,0.25,random,56,0.23118284040394377
+Diabetes,0.25,reverse,56,0.20348475997702375
+Diabetes,0.25,cp,56,0.17200372706454659

@@ -1,0 +1,187 @@
+{
+ "CASC (Census)": {
+  "kb": 54,
+  "rows": [
+   {
+    "attribute": "PTOTVAL",
+    "centrality": 6.761131039790288,
+    "max_rho": 0.8942908004253804,
+    "adk_k": 32,
+    "cp_k": 32
+   },
+   {
+    "attribute": "FEDTAX",
+    "centrality": 6.710422585253563,
+    "max_rho": 0.991634280664964,
+    "adk_k": 32,
+    "cp_k": 32
+   },
+   {
+    "attribute": "TAXINC",
+    "centrality": 6.649377471521693,
+    "max_rho": 0.991634280664964,
+    "adk_k": 32,
+    "cp_k": 32
+   },
+   {
+    "attribute": "AGI",
+    "centrality": 6.625373171757282,
+    "max_rho": 0.9814585651127006,
+    "adk_k": 32,
+    "cp_k": 32
+   },
+   {
+    "attribute": "WSALVAL",
+    "centrality": 6.468567100899692,
+    "max_rho": 0.9719395588826392,
+    "adk_k": 54,
+    "cp_k": 32
+   },
+   {
+    "attribute": "FICA",
+    "centrality": 6.413610701038937,
+    "max_rho": 0.9519303392088421,
+    "adk_k": 54,
+    "cp_k": 32
+   },
+   {
+    "attribute": "ERNVAL",
+    "centrality": 6.371877238619207,
+    "max_rho": 0.971939558882639,
+    "adk_k": 54,
+    "cp_k": 32
+   },
+   {
+    "attribute": "STATETAX",
+    "centrality": 6.053076397933156,
+    "max_rho": 0.8530394163765761,
+    "adk_k": 54,
+    "cp_k": 32
+   },
+   {
+    "attribute": "EMCONTRB",
+    "centrality": 3.9586009870800245,
+    "max_rho": 0.5525186836343238,
+    "adk_k": 91,
+    "cp_k": 32
+   },
+   {
+    "attribute": "INTVAL",
+    "centrality": 3.0005715422284993,
+    "max_rho": 0.44308107663964375,
+    "adk_k": 91,
+    "cp_k": 259
+   },
+   {
+    "attribute": "POTHVAL",
+    "centrality": 1.640769082101701,
+    "max_rho": 0.44308107663964386,
+    "adk_k": 91,
+    "cp_k": 259
+   },
+   {
+    "attribute": "AFNLWGT",
+    "centrality": 0.4600931807394274,
+    "max_rho": 0.10865189927860591,
+    "adk_k": 91,
+    "cp_k": 259
+   }
+  ]
+ },
+ "Simulated financial": {
+  "kb": 50,
+  "rows": [
+   {
+    "attribute": "income",
+    "centrality": 5.507949854593008,
+    "max_rho": 0.9831533271533272,
+    "adk_k": 30,
+    "cp_k": 30
+   },
+   {
+    "attribute": "taxable_income",
+    "centrality": 5.505117638710656,
+    "max_rho": 0.9841942681942683,
+    "adk_k": 30,
+    "cp_k": 30
+   },
+   {
+    "attribute": "fica",
+    "centrality": 5.447095229449512,
+    "max_rho": 0.9841942681942683,
+    "adk_k": 30,
+    "cp_k": 30
+   },
+   {
+    "attribute": "federal_tax",
+    "centrality": 5.197185306138931,
+    "max_rho": 0.9159315519315521,
+    "adk_k": 30,
+    "cp_k": 30
+   },
+   {
+    "attribute": "state_tax",
+    "centrality": 4.405041549784934,
+    "max_rho": 0.7532781092781093,
+    "adk_k": 30,
+    "cp_k": 30
+   },
+   {
+    "attribute": "age",
+    "centrality": 3.359305710387993,
+    "max_rho": 0.5959143305403677,
+    "adk_k": 50,
+    "cp_k": 30
+   },
+   {
+    "attribute": "savings",
+    "centrality": 2.580961491481954,
+    "max_rho": 0.40014214014214017,
+    "adk_k": 50,
+    "cp_k": 77
+   },
+   {
+    "attribute": "debt",
+    "centrality": 2.5561747906012977,
+    "max_rho": 0.3907252027252028,
+    "adk_k": 50,
+    "cp_k": 77
+   },
+   {
+    "attribute": "education_years",
+    "centrality": 2.216078758969019,
+    "max_rho": 0.3770564873621317,
+    "adk_k": 50,
+    "cp_k": 77
+   },
+   {
+    "attribute": "record_id",
+    "centrality": 0.6938833630049861,
+    "max_rho": 0.09292210492210493,
+    "adk_k": 95,
+    "cp_k": 77
+   },
+   {
+    "attribute": "household_size",
+    "centrality": 0.3168209787078506,
+    "max_rho": 0.045661561762508324,
+    "adk_k": 95,
+    "cp_k": 77
+   },
+   {
+    "attribute": "work_hours",
+    "centrality": 0.2970499065898999,
+    "max_rho": 0.066805984301763,
+    "adk_k": 95,
+    "cp_k": 77
+   },
+   {
+    "attribute": "zip_code",
+    "centrality": 0.21875244306406777,
+    "max_rho": 0.03916080410066341,
+    "adk_k": 95,
+    "cp_k": 77
+   }
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+group,dataset,u1,share,type,band
+dev,Artificial (paper),-9.98488903688562,0.2,simulated,>=20%
+dev,Auto MPG,-9.32321992641982,0.0,real,0%
+dev,Breast cancer,-10.513058752259765,0.0,real,0%
+dev,CASC (Census),-7.367664158728451,0.08333333333333333,real,1-19%
+dev,Diabetes,-1.7326522053702051,0.0,real,0%
+dev,Diamonds (3000-row sample),19.14386502564307,0.2857142857142857,real,>=20%
+dev,Simulated financial,33.1284574553891,0.3076923076923077,simulated,>=20%
+dev,Simulated healthcare,26.591640843354696,0.26666666666666666,simulated,>=20%
+dev,Wine,-30.263265607100013,0.0,real,0%
+heldout_real,California housing,3.415550831065461,0.0,real,0%
+heldout_real,Exoplanets,-17.734223154632772,0.2,real,>=20%
+heldout_real,Gapminder,32.85426694564523,0.4,real,>=20%
+heldout_real,NYC taxi trips,-10.04294908233609,0.16666666666666666,real,1-19%
+heldout_real,Titanic,-0.7453243705557091,0.0,real,0%
+heldout_sim_cont,simC0,17.812172765104687,0.6875,simulated,>=20%
+heldout_sim_cont,simC10,36.713001893438665,0.4166666666666667,simulated,>=20%
+heldout_sim_cont,simC12,17.93229832002648,0.6666666666666666,simulated,>=20%
+heldout_sim_cont,simC14,8.427023187788226,0.75,simulated,>=20%
+heldout_sim_cont,simC16,22.147425446324213,0.6666666666666666,simulated,>=20%
+heldout_sim_cont,simC18,12.822289486249153,0.8125,simulated,>=20%
+heldout_sim_cont,simC2,29.754264597876745,0.5,simulated,>=20%
+heldout_sim_cont,simC4,38.16241578659057,0.375,simulated,>=20%
+heldout_sim_cont,simC6,-8.719444503099545,1.0,simulated,>=20%
+heldout_sim_cont,simC8,-28.264330955324496,1.0,simulated,>=20%
+heldout_sim_tied,simT1,27.330771152426983,0.625,simulated,>=20%
+heldout_sim_tied,simT11,34.61290027686422,0.6666666666666666,simulated,>=20%
+heldout_sim_tied,simT13,5.265880373678517,0.5,simulated,>=20%
+heldout_sim_tied,simT15,4.738739789742545,0.5,simulated,>=20%
+heldout_sim_tied,simT17,17.203731180435085,0.75,simulated,>=20%
+heldout_sim_tied,simT19,24.65476261651832,0.6666666666666666,simulated,>=20%
+heldout_sim_tied,simT3,-10.963342978174026,0.625,simulated,>=20%
+heldout_sim_tied,simT5,11.68896149999742,0.6666666666666666,simulated,>=20%
+heldout_sim_tied,simT7,25.4698023515012,0.5833333333333334,simulated,>=20%
+heldout_sim_tied,simT9,21.11907828777888,1.0,simulated,>=20%
